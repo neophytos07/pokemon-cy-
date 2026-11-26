@@ -1,4 +1,4 @@
-# Pokémon Kypros: region design (v0.2)
+# Pokémon Kypros: region design (v0.3)
 
 A FireRed hack set on an island region modelled on Cyprus, treated as one unified island and using
 **Greek place names only**. It is built from source on the `pret/pokefirered` decompilation. Every change
@@ -9,7 +9,7 @@ lives as plain text and scripts in `kypros/`, and `kypros/build_all.sh` rebuilds
 ## 1. How to play
 
 1. Start from your own **Pokémon FireRed (USA) v1.0** ROM (BPRE rev 0, SHA-1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`).
-2. Apply `Kypros_v0.2_FireRed_US_v1.0.xdelta` with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Delta Patcher.
+2. Apply `Kypros_v0.3_FireRed_US_v1.0.xdelta` with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Delta Patcher.
 
 ## 2. What changed in v0.2
 
@@ -127,6 +127,24 @@ The National Pokédex is on from the start.
 ---
 
 ## 7. Phase 3: rebuilding the overworld on the real island
+
+### Done: ROUTE 1, KOUKLIA → PAFOS (v0.3)
+
+Route 1 is rebuilt from real terrain: 62×28 tiles at 300 m per tile (`kypros/overworld/route1.py`).
+- **Orientation:** KOUKLIA attaches at the south-east corner and PAFOS (Ktima, the upper town) at the north-west,
+  exactly as they sit on the island.
+- **Coast:** the real coastline runs diagonally, with the sea and beaches to the south-west.
+- **Road:** follows the old coast road across the plain, about 1 km inland, passing through Geroskipou.
+- **Ledges:** appear where the real ground drops toward the sea.
+- **Inland:** fields of tall grass on the farmland, and the forested Pafos foothills in the north-east.
+- **Tiles:** chosen by `autotile.py`, which learned 19,208 tile patterns from FireRed's own maps,
+  so shorelines, forest edges and path edges use the same tiles Game Freak used.
+- **Tested:** in an emulator, the player walks the whole road from Kouklia's exit into Pafos.
+
+The towns of Kouklia and Pafos still use FireRed's town layouts, because their buildings and story
+scenes are tied to those positions. Re-dressing them comes later.
+
+### Method for the remaining routes
 
 `kypros/overworld/blueprint.png` covers the island at 1 tile = 400 m. Each pixel is one metatile,
 coloured by terrain class: sea, beach, plain, lowland, hills, forest, mountain, peak, salt lake.

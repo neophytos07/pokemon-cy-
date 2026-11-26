@@ -16,12 +16,12 @@
   "connections": [
     {
       "map": "MAP_VIRIDIAN_CITY",
-      "offset": -12,
+      "offset": -18,
       "direction": "up"
     },
     {
       "map": "MAP_PALLET_TOWN",
-      "offset": 0,
+      "offset": 38,
       "direction": "down"
     }
   ],
@@ -29,8 +29,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CLERK",
-      "x": 6,
-      "y": 28,
+      "x": 41,
+      "y": 25,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
       "movement_range_x": 1,
@@ -43,8 +43,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BOY",
-      "x": 19,
-      "y": 16,
+      "x": 21,
+      "y": 17,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
       "movement_range_x": 1,
@@ -60,8 +60,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 9,
-      "y": 31,
+      "x": 48,
+      "y": 25,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route1_EventScript_RouteSign"
