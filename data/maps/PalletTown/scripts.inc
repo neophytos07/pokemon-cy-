@@ -447,3 +447,19 @@ PalletTown_EventScript_SignLadyStartShowSign::
 	call PalletTown_EventScript_SignLadyShowSign
 	release
 	end
+
+Kouklia_EventScript_SanctuarySign::
+	msgbox Kouklia_EventScript_SanctuarySign_Text, MSGBOX_SIGN
+	end
+
+Kouklia_EventScript_LockedDoor::
+	msgbox Kouklia_EventScript_LockedDoor_Text, MSGBOX_SIGN
+	end
+
+Kouklia_EventScript_Archaeologist::
+	msgbox Kouklia_EventScript_Archaeologist_Text, MSGBOX_NPC
+	end
+
+Kouklia_EventScript_Yiayia::
+	msgbox Kouklia_EventScript_Yiayia_Text, MSGBOX_NPC
+	end

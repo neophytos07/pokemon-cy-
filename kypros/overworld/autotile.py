@@ -13,11 +13,14 @@ import numpy as np
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 CACHE = pathlib.Path(__file__).with_name("autotile_rules.json")
 
-SEA, SAND, GRASS, TALL, PATH, TREE, LEDGE, OTHER = range(8)
-NAMES = ["sea", "sand", "grass", "tall", "path", "tree", "ledge", "other"]
+SEA, SAND, GRASS, TALL, PATH, TREE, LEDGE, OTHER, PAVE, CLIFF, FENCE = range(11)
+NAMES = ["sea", "sand", "grass", "tall", "path", "tree", "ledge", "other", "pave", "cliff", "fence"]
 TREE_IDS = {0x14, 0x15, 0x16, 0x17, 0x1c, 0x1d, 0x1e, 0x1f, 0x24, 0x25, 0x26, 0x27}
 PATH_IDS = {0xd3, 0xd4, 0xd5, 0xdb, 0xdc, 0xdd, 0xe3, 0xe4, 0xe5, 0x102, 0x103, 0x104, 0x105}
 GRASS_IDS = {0x1, 0x4, 0x8, 0x9, 0xa, 0xb, 0xe, 0xf, 0x10, 0x11}
+PAVE_IDS = {0x158, 0x159, 0x15e, 0x160, 0x165, 0x166, 0x167, 0x16d, 0x16e, 0x16f, 0x175, 0x176, 0x177}
+CLIFF_IDS = {0x69, 0x6b, 0x6c, 0x6d, 0x71, 0x72, 0x73, 0x75, 0x79, 0x7a, 0x7b, 0x7c, 0x7d, 0xb2, 0xba, 0xbb, 0x61, 0x62, 0x63, 0x64, 0x65, 0x66, 0x67, 0x68, 0x6a, 0x6e, 0x6f, 0x70, 0x74, 0x76, 0x77, 0x78}
+FENCE_IDS = {0xe7, 0xec, 0xed, 0xf4, 0xf5, 0xfc, 0xfd, 0xe6, 0xe8, 0xee, 0xef}
 WATER_ROCKS = {0x108, 0x109, 0x110, 0x111, 0x118, 0x119, 0x1cb, 0x1cc, 0x1d3, 0x1d4}
 
 def behaviours():
@@ -43,6 +46,9 @@ def classify(block, attrs, beh):
     if b == "MB_TALL_GRASS": return TALL
     if b.startswith("MB_JUMP_SOUTH"): return LEDGE
     if mid in TREE_IDS and col: return TREE
+    if mid in PAVE_IDS and not col: return PAVE
+    if mid in CLIFF_IDS and col: return CLIFF
+    if mid in FENCE_IDS and col: return FENCE
     if mid in PATH_IDS and not col: return PATH
     if mid in GRASS_IDS and not col: return GRASS
     return OTHER
@@ -87,6 +93,7 @@ def tile(cls):
     R = rules(); h, w = cls.shape; out = np.zeros((h, w), np.uint16); miss = collections.Counter()
     for y in range(h):
         for x in range(w):
+            if cls[y, x] == OTHER: continue          # filled by the caller (original map or a stamp)
             for i, k in enumerate(keys(cls, x, y)):
                 v = R.get(repr(k))
                 if v is not None:

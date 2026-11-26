@@ -65,3 +65,26 @@ PalletTown_Text_OakYouEnjoyingTraveling::
     .string "Good for you, good for you.\n"
     .string "Hohoho.$"
 
+
+Kouklia_EventScript_SanctuarySign_Text::
+    .string "SANCTUARY OF APHRODITE\n"
+    .string "PALAIPAFOS, 12th century BC.\p"
+    .string "Pilgrims came from all over the\n"
+    .string "ancient world to worship here.$"
+
+Kouklia_EventScript_LockedDoor_Text::
+    .string "The door is locked…\n"
+    .string "The family must be at the kafenío.$"
+
+Kouklia_EventScript_Archaeologist_Text::
+    .string "Ela, come see! These stones were\n"
+    .string "the temple of Aphrodite herself.\p"
+    .string "People say she rose from the sea\n"
+    .string "at PETRA TOU ROMIOU, just east of\l"
+    .string "here. The whole village is proud!$"
+
+Kouklia_EventScript_Yiayia_Text::
+    .string "Ah, PROF. ELIA's young helper!\p"
+    .string "In KOUKLIA we all know each other.\n"
+    .string "You can't sneeze without three\l"
+    .string "yiayiádes saying “Yia sou!”$"

@@ -122,3 +122,45 @@ ViridianCity_Text_GymSign::
 ViridianCity_Text_GymDoorsAreLocked::
     .string "PAFOS GYM's doors are locked…$"
 
+
+KatoPafos_EventScript_DistrictSign_Text::
+    .string "KATO PAFOS\n"
+    .string "Harbour, Mosaics and the Sea$"
+
+KatoPafos_EventScript_CastleSign_Text::
+    .string "PAFOS CASTLE\p"
+    .string "First a Byzantine fort guarding the\n"
+    .string "harbour, rebuilt by the Venetians\l"
+    .string "and the Ottomans.$"
+
+KatoPafos_EventScript_MosaicsSign_Text::
+    .string "HOUSE OF DIONYSOS\n"
+    .string "Roman mosaic floors, 2nd century.\p"
+    .string "Please don't let your POKéMON\n"
+    .string "dig in the excavations!$"
+
+KatoPafos_EventScript_LighthouseSign_Text::
+    .string "PAFOS LIGHTHOUSE\n"
+    .string "It stands right in the ancient city.$"
+
+KatoPafos_EventScript_LockedDoor_Text::
+    .string "The door is locked…\n"
+    .string "Nobody's home. Gone to the beach.$"
+
+KatoPafos_EventScript_Fisher_Text::
+    .string "Ela re! Fresh barboúnia today!\p"
+    .string "When the sea is calm like this,\n"
+    .string "TENTACOOL drift into the harbour.\l"
+    .string "Watch your feet!$"
+
+KatoPafos_EventScript_Tourist_Text::
+    .string "These mosaics are 1,800 years old!\p"
+    .string "There's Dionysos with his wine…\n"
+    .string "Nicer than my flat's floor!$"
+
+KatoPafos_EventScript_Yiayia_Text::
+    .string "Kalós írtes, my child!\p"
+    .string "KTIMA up the hill is where we\n"
+    .string "do our shopping. Down here in KATO\l"
+    .string "PAFOS it's tourists and the sea.\p"
+    .string "And don't walk around hungry, eh?$"

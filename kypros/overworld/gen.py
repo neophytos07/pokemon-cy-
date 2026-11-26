@@ -63,7 +63,7 @@ def write_layout(layout_id, blocks, border):
     assert (w + 15) * (h + 14) <= 0x2800, "map too large for the GBA map buffer"
     lay["width"], lay["height"] = w, h
     (ROOT / lay["blockdata_filepath"]).write_bytes(struct.pack(f"<{w*h}H", *[int(v) for v in blocks.flatten()]))
-    (ROOT / lay["border_filepath"]).write_bytes(struct.pack("<4H", *border))
+    if border is not None: (ROOT / lay["border_filepath"]).write_bytes(struct.pack("<4H", *border))
     (ROOT / "data/layouts/layouts.json").write_text(json.dumps(L, indent=2) + "\n")
 
 def edit_map(name, fn):
@@ -99,3 +99,16 @@ def clean_land(land, min_island=6):
                 if len(comp) < min_island:
                     for a, b in comp: land[b, a] = False
     return land
+
+def land_smooth(lat, lon):
+    """Bilinear land fraction (0..1) for smooth coastlines when zoomed in past the grid resolution."""
+    fx = (lon - LON0) / RES - 0.5; fy = (LAT0 - lat) / RES - 0.5
+    x0, y0 = int(np.floor(fx)), int(np.floor(fy)); tx, ty = fx - x0, fy - y0
+    def L(x, y): return float(LAND[min(max(y, 0), LAND.shape[0] - 1), min(max(x, 0), LAND.shape[1] - 1)])
+    a = L(x0, y0) * (1 - tx) + L(x0 + 1, y0) * tx; b = L(x0, y0 + 1) * (1 - tx) + L(x0 + 1, y0 + 1) * tx
+    return a * (1 - ty) + b * ty
+
+def stamp(layout_id, x0, y0, w, h):
+    import sys; sys.path.insert(0, str(ROOT / "kypros/tools")); import maprender as M
+    g, _ = M.load_blocks(layout_id)
+    return g[y0:y0 + h, x0:x0 + w].copy()

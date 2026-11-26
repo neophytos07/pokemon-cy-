@@ -16,7 +16,7 @@
   "connections": [
     {
       "map": "MAP_VIRIDIAN_CITY",
-      "offset": -18,
+      "offset": -36,
       "direction": "up"
     },
     {

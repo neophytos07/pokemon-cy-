@@ -1,4 +1,4 @@
-# Pokémon Kypros: region design (v0.3)
+# Pokémon Kypros: region design (v0.4)
 
 A FireRed hack set on an island region modelled on Cyprus, treated as one unified island and using
 **Greek place names only**. It is built from source on the `pret/pokefirered` decompilation. Every change
@@ -9,7 +9,7 @@ lives as plain text and scripts in `kypros/`, and `kypros/build_all.sh` rebuilds
 ## 1. How to play
 
 1. Start from your own **Pokémon FireRed (USA) v1.0** ROM (BPRE rev 0, SHA-1 `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`).
-2. Apply `Kypros_v0.3_FireRed_US_v1.0.xdelta` with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Delta Patcher.
+2. Apply `Kypros_v0.4_FireRed_US_v1.0.xdelta` with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Delta Patcher.
 
 ## 2. What changed in v0.2
 
@@ -141,8 +141,30 @@ Route 1 is rebuilt from real terrain: 62×28 tiles at 300 m per tile (`kypros/ov
   so shorelines, forest edges and path edges use the same tiles Game Freak used.
 - **Tested:** in an emulator, the player walks the whole road from Kouklia's exit into Pafos.
 
-The towns of Kouklia and Pafos still use FireRed's town layouts, because their buildings and story
-scenes are tied to those positions. Re-dressing them comes later.
+### Done: KOUKLIA and PAFOS at real-life scale (v0.4)
+
+Both towns keep FireRed's original town core at the same coordinates, so every story scene, door,
+respawn point and the credits camera still work. They grow outward from that core (`kypros/overworld/towns.py`).
+
+**KOUKLIA** is a small historic hill village (~700 people), 34×20 tiles, still the smallest place on the map.
+- It grows east, along a lane through the old tree wall, to the **Sanctuary of Aphrodite at Palaipafos**:
+  a fenced excavation with a sand floor and standing stones.
+- New: one more stone village house, an archaeologist who points you to Petra tou Romiou, and the village yiayia.
+
+**PAFOS** is a city, 48×58 tiles, nearly three times Kouklia's area.
+- FireRed's town is now **Ktima**, the upper town, with its rock cliffs as the escarpment.
+- A new district, **Kato Pafos**, is generated below it from the real coastline (~90 m per tile):
+  - the promontory with the **House of Dionysos mosaics park** and the **lighthouse**
+  - the **harbour quay** and **Pafos Castle**
+  - the avenue down from Ktima, streets of houses, and beaches
+  - the road east toward Geroskipou, where **Route 1** now joins
+- New NPCs: a fisherman on the quay, a tourist at the mosaics, and a yiayia, all speaking Cypriot.
+
+**Tested in the emulator:**
+- Walked Route 1 into Kato Pafos, along the quay, and talked to the fisherman.
+- In Kouklia, read the sanctuary sign and talked to the yiayia.
+
+**Not yet changed:** Route 22 still leaves Pafos on the west. It gets re-pointed east toward Troodos when Route 22 is rebuilt.
 
 ### Method for the remaining routes
 

@@ -235,3 +235,35 @@ ViridianCity_EventScript_DoTutorialBattle::
 	giveitem ITEM_TEACHY_TV
 	msgbox ViridianCity_Text_WatchThatToLearnBasics
 	return
+
+KatoPafos_EventScript_DistrictSign::
+	msgbox KatoPafos_EventScript_DistrictSign_Text, MSGBOX_SIGN
+	end
+
+KatoPafos_EventScript_CastleSign::
+	msgbox KatoPafos_EventScript_CastleSign_Text, MSGBOX_SIGN
+	end
+
+KatoPafos_EventScript_MosaicsSign::
+	msgbox KatoPafos_EventScript_MosaicsSign_Text, MSGBOX_SIGN
+	end
+
+KatoPafos_EventScript_LighthouseSign::
+	msgbox KatoPafos_EventScript_LighthouseSign_Text, MSGBOX_SIGN
+	end
+
+KatoPafos_EventScript_LockedDoor::
+	msgbox KatoPafos_EventScript_LockedDoor_Text, MSGBOX_SIGN
+	end
+
+KatoPafos_EventScript_Fisher::
+	msgbox KatoPafos_EventScript_Fisher_Text, MSGBOX_NPC
+	end
+
+KatoPafos_EventScript_Tourist::
+	msgbox KatoPafos_EventScript_Tourist_Text, MSGBOX_NPC
+	end
+
+KatoPafos_EventScript_Yiayia::
+	msgbox KatoPafos_EventScript_Yiayia_Text, MSGBOX_NPC
+	end

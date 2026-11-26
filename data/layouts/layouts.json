@@ -741,7 +741,7 @@
     {
       "id": "LAYOUT_PALLET_TOWN",
       "name": "PalletTown_Layout",
-      "width": 24,
+      "width": 34,
       "height": 20,
       "border_width": 2,
       "border_height": 2,
@@ -754,7 +754,7 @@
       "id": "LAYOUT_VIRIDIAN_CITY",
       "name": "ViridianCity_Layout",
       "width": 48,
-      "height": 40,
+      "height": 58,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
