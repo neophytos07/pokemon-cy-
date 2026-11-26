@@ -22,8 +22,8 @@ TwoIsland_Text_AddedMerchandiseForLostelle::
     .string "for your rescue of LOSTELLE.\p"
     .string "Thanks to your feat, the people of\n"
     .string "THREE ISLAND have changed their\l"
-    .string "attitudes about KANTO people.\p"
-    .string "And, I'm from KANTO, you see.\p"
+    .string "attitudes about KYPROS people.\p"
+    .string "And, I'm from KYPROS, you see.\p"
     .string "The people of THREE ISLAND\n"
     .string "helped me add to my merchandise.$"
 
@@ -41,7 +41,7 @@ TwoIsland_Text_BringingItemsFromDistantLands::
 
 TwoIsland_Text_FellowMovedFromCeladonCity::
     .string "That fellow there, he moved here\n"
-    .string "from CELADON CITY.\p"
+    .string "from AGIA NAPA.\p"
     .string "He started up a shop with his\n"
     .string "younger brother.\p"
     .string "You have to wonder if he knew what\n"
@@ -59,7 +59,7 @@ TwoIsland_Text_BrunoCameToIslandWhileBack::
     .string "A famous TRAINER came to the\n"
     .string "ISLAND a little while back.\p"
     .string "He's one of the ELITE FOUR.\n"
-    .string "His name is BRUNO.\p"
+    .string "His name is DIGENIS.\p"
     .string "He went away disappointed when he\n"
     .string "found out that they were all sold\l"
     .string "out of Rage Candybars.$"

@@ -30,7 +30,7 @@ Route6_Text_KeigoDefeat::
 
 Route6_Text_KeigoPostBattle::
     .string "I like bugs, so I'm going back to\n"
-    .string "VIRIDIAN FOREST.$"
+    .string "MACHAIRAS WOODS.$"
 
 Route6_Text_JeffIntro::
     .string "Huh?\n"
@@ -69,5 +69,5 @@ Route6_Text_ElijahPostBattle::
 
 Route6_Text_UndergroundPathSign::
     .string "UNDERGROUND PATH\n"
-    .string "CERULEAN CITY - VERMILION CITY$"
+    .string "KERYNEIA - LEMESOS$"
 

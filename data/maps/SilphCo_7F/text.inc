@@ -111,8 +111,8 @@ SilphCo_7F_Text_RivalIntro::
     .string "turn up if I waited here!\p"
     .string "I guess TEAM ROCKET slowed you\n"
     .string "down! Not that I care!\p"
-    .string "I saw you in SAFFRON, so I decided\n"
-    .string "to see if you got better!$"
+    .string "I saw you in LEFKOSIA, so I\n"
+    .string "wanted to see if you got better!$"
 
 SilphCo_7F_Text_RivalDefeat::
     .string "Oh, man!\n"

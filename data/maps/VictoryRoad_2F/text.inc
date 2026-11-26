@@ -11,7 +11,7 @@ VictoryRoad_2F_Text_DawsonPostBattle::
     .string "knowledge about POKéMON!$"
 
 VictoryRoad_2F_Text_DaisukeIntro::
-    .string "This here is VICTORY ROAD.\n"
+    .string "This here is OLYMPOS PASS.\n"
     .string "It's the final test for TRAINERS!$"
 
 VictoryRoad_2F_Text_DaisukeDefeat::
@@ -40,10 +40,10 @@ VictoryRoad_2F_Text_VincentDefeat::
 
 VictoryRoad_2F_Text_VincentPostBattle::
     .string "You earned the right to be on\n"
-    .string "VICTORY ROAD…$"
+    .string "OLYMPOS PASS…$"
 
 VictoryRoad_2F_Text_GregoryIntro::
-    .string "Is VICTORY ROAD too tough?$"
+    .string "Is OLYMPOS PASS too tough?$"
 
 VictoryRoad_2F_Text_GregoryDefeat::
     .string "Well done!$"

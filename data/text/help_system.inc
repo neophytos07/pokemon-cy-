@@ -616,7 +616,7 @@ Help_Text_UsingMailbox::
 	.string "  Using “MAILBOX”$"
 
 Help_Text_UsingProfOaksPC::
-	.string " Using “PROF. OAK'S PC”$"
+	.string " Using “PROF. ELIA'S PC”$"
 
 Help_Text_OpeningMenu::
 	.string "Opening the MENU$"
@@ -917,8 +917,8 @@ Help_Text_HowToUseMailbox::
 	.string "   make a POKéMON hold MAIL.$"
 
 Help_Text_HowToUseProfOaksPC::
-	.string "{CIRCLE_1} Select “PROF. OAK'S PC” on the PC.\n"
-	.string "{CIRCLE_2} PROF. OAK will evaluate your\n"
+	.string "{CIRCLE_1} Select “PROF. ELIA'S PC” on the PC.\n"
+	.string "{CIRCLE_2} PROF. ELIA will evaluate your\n"
 	.string "   POKéDEX.\n"
 	.string "His evaluations should give you hints\n"
 	.string "for catching more POKéMON!$"
@@ -1036,13 +1036,13 @@ Help_Text_HowToRegisterKeyItem::
 
 Help_Text_HowToUseBall::
 	.string "{CIRCLE_1} Select to throw the special POKé\n"
-	.string "   BALL used only in the SAFARI ZONE.\n"
+	.string "   BALL used only in the AKAMAS PARK.\n"
 	.string "When wild POKéMON appear, throw lots\n"
 	.string "of SAFARI BALLS to catch them!$"
 
 Help_Text_HowToUseBait::
 	.string "{CIRCLE_1} Select to throw the special food\n"
-	.string "   used only in the SAFARI ZONE.\n"
+	.string "   used only in the AKAMAS PARK.\n"
 	.string "It is POKéMON food rolled up into\n"
 	.string "a ball for easy eating. When BAIT is\n"
 	.string "thrown, the wild POKéMON may get\n"
@@ -1050,7 +1050,7 @@ Help_Text_HowToUseBait::
 
 Help_Text_HowToUseRock::
 	.string "{CIRCLE_1} Select to throw a rock lying on\n"
-	.string "   the ground in the SAFARI ZONE.\n"
+	.string "   the ground in the AKAMAS PARK.\n"
 	.string "Throwing a rock at a POKéMON may \n"
 	.string "make it run away, but it becomes easier\n"
 	.string "to catch!$"

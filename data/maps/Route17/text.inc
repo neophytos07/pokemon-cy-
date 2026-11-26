@@ -23,7 +23,7 @@ Route17_Text_IsaiahPostBattle::
     .string "here!$"
 
 Route17_Text_VirgilIntro::
-    .string "You heading to FUCHSIA?$"
+    .string "You heading to POLIS?$"
 
 Route17_Text_VirgilDefeat::
     .string "Crash and burn!$"
@@ -49,7 +49,7 @@ Route17_Text_NikolasDefeat::
 
 Route17_Text_NikolasPostBattle::
     .string "I got my VOLTORB at the abandoned\n"
-    .string "POWER PLANT.$"
+    .string "SOLAR PLANT.$"
 
 Route17_Text_ZeekIntro::
     .string "I leveled up my POKéMON, but it\n"
@@ -118,7 +118,7 @@ Route17_Text_PressBToStayInPlace::
 
 Route17_Text_RouteSign::
     .string "ROUTE 17\n"
-    .string "CELADON CITY - FUCHSIA CITY$"
+    .string "AGIA NAPA - POLIS$"
 
 Route17_Text_DontThrowGameThrowBalls::
     .string "It's a notice!\p"

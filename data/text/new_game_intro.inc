@@ -187,12 +187,14 @@ gPikachuIntro_Text_Page3::
     .string "adventure begin!$"
 
 gOakSpeech_Text_WelcomeToTheWorld::
-    .string "Hello, there!\n"
-    .string "Glad to meet you!\p"
-    .string "Welcome to the world of POKéMON!\p"
-    .string "My name is OAK.\p"
-    .string "People affectionately refer to me\n"
-    .string "as the POKéMON PROFESSOR.\p$"
+    .string "Ela! Kalós írtes!\n"
+    .string "Welcome, welcome!\p"
+    .string "Welcome to the island of KYPROS,\n"
+    .string "and to the world of POKéMON!\p"
+    .string "My name is ELIA.\n"
+    .string "Like the olive, I'm rooted here.\p"
+    .string "People affectionately call me\n"
+    .string "the POKéMON PROFESSOR.\p$"
 
 gOakSpeech_Text_ThisWorld::
     .string "This world…$"
@@ -205,7 +207,8 @@ gOakSpeech_Text_IStudyPokemon::
     .string "For some people, POKéMON are pets.\n"
     .string "Others use them for battling.\p"
     .string "As for myself…\p"
-    .string "I study POKéMON as a profession.\p$"
+    .string "I study the POKéMON of KYPROS,\n"
+    .string "from the TROODOS peaks to the sea.\p$"
 
 gOakSpeech_Text_TellMeALittleAboutYourself::
     .string "But first, tell me a little about\n"
@@ -238,6 +241,6 @@ gOakSpeech_Text_RememberRivalsName::
 gOakSpeech_Text_LetsGo::
     .string "{PLAYER}!\p"
     .string "Your very own POKéMON legend is\n"
-    .string "about to unfold!\p"
-    .string "A world of dreams and adventures\n"
-    .string "with POKéMON awaits! Let's go!$"
+    .string "about to unfold on KYPROS!\p"
+    .string "Sun, sea, mountains, and mezé…\n"
+    .string "Adventure awaits! So áde, let's go!$"

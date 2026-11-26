@@ -1,17 +1,15 @@
 PokemonLeague_LoreleisRoom_Text_Intro::
     .string "Welcome to the POKéMON LEAGUE.\p"
-    .string "I am LORELEI of the ELITE FOUR.\p"
-    .string "No one can best me when it comes\n"
-    .string "to icy POKéMON.\p"
-    .string "Freezing moves are powerful.\p"
-    .string "Your POKéMON will be at my mercy\n"
-    .string "when they are frozen solid.\p"
-    .string "Hahaha!\n"
+    .string "I am CHIONI of the ELITE FOUR.\p"
+    .string "My name means “snow.” In winter,\n"
+    .string "it falls thick on MT. OLYMPOS.\p"
+    .string "People forget KYPROS has winter.\n"
+    .string "My ICE POKéMON never let them.\p"
     .string "Are you ready?{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LoreleisRoom_Text_RematchIntro::
     .string "Welcome to the POKéMON LEAGUE.\p"
-    .string "I, LORELEI of the ELITE FOUR,\n"
+    .string "I, CHIONI of the ELITE FOUR,\n"
     .string "have returned!\p"
     .string "You know how it goes.\n"
     .string "No one can best me when it comes\l"

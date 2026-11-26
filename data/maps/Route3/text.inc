@@ -1,12 +1,12 @@
 Route3_Text_TunnelFromCeruleanTiring::
     .string "Whew… I better take a rest…\n"
     .string "Groan…\p"
-    .string "That tunnel from CERULEAN takes a\n"
+    .string "That tunnel from KERYNEIA takes a\n"
     .string "lot out of you!$"
 
 Route3_Text_ColtonIntro::
     .string "Hey!\n"
-    .string "I saw you in VIRIDIAN FOREST!$"
+    .string "I saw you in MACHAIRAS WOODS!$"
 
 Route3_Text_ColtonDefeat::
     .string "You beat me again!$"
@@ -96,9 +96,9 @@ Route3_Text_RobinDefeat::
 
 Route3_Text_RobinPostBattle::
     .string "ROUTE 4 is at the foot of\n"
-    .string "MT. MOON.$"
+    .string "COPPER MINE.$"
 
 Route3_Text_RouteSign::
     .string "ROUTE 3\n"
-    .string "MT. MOON AHEAD$"
+    .string "COPPER MINE AHEAD$"
 

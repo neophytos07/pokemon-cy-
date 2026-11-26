@@ -148,7 +148,7 @@ CeruleanCity_Text_WantBrightRedBicycle::
     .string "get dirty.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-    .string "This is CERULEAN CAVE.\p"
+    .string "This is AVAKAS GORGE.\p"
     .string "Horribly strong POKéMON live inside\n"
     .string "there.\p"
     .string "It takes a very special TRAINER to\n"
@@ -160,9 +160,8 @@ CeruleanCity_Text_ThisIsCeruleanCave::
     .string "made a great achievement.$"
 
 CeruleanCity_Text_CitySign::
-    .string "CERULEAN CITY\n"
-    .string "A Mysterious, Blue Aura Surrounds\l"
-    .string "It$"
+    .string "KERYNEIA\n"
+    .string "A Harbor Watched by a Castle$"
 
 CeruleanCity_Text_TrainerTipsHeldItems::
     .string "TRAINER TIPS\p"
@@ -176,7 +175,7 @@ CeruleanCity_Text_BikeShopSign::
     .string "BIKE SHOP$"
 
 CeruleanCity_Text_GymSign::
-    .string "CERULEAN CITY POKéMON GYM\n"
-    .string "LEADER: MISTY\l"
+    .string "KERYNEIA POKéMON GYM\n"
+    .string "LEADER: MARINA\l"
     .string "The Tomboyish Mermaid!$"
 

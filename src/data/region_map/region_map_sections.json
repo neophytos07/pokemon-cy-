@@ -266,7 +266,7 @@
     },
     {
       "id": "MAPSEC_PALLET_TOWN",
-      "name": "PALLET TOWN",
+      "name": "LEFKARA",
       "x": 4,
       "y": 11,
       "width": 1,
@@ -274,7 +274,7 @@
     },
     {
       "id": "MAPSEC_VIRIDIAN_CITY",
-      "name": "VIRIDIAN CITY",
+      "name": "LARNAKA",
       "x": 4,
       "y": 8,
       "width": 1,
@@ -282,7 +282,7 @@
     },
     {
       "id": "MAPSEC_PEWTER_CITY",
-      "name": "PEWTER CITY",
+      "name": "KOURION",
       "x": 4,
       "y": 4,
       "width": 1,
@@ -290,7 +290,7 @@
     },
     {
       "id": "MAPSEC_CERULEAN_CITY",
-      "name": "CERULEAN CITY",
+      "name": "KERYNEIA",
       "x": 14,
       "y": 3,
       "width": 1,
@@ -298,7 +298,7 @@
     },
     {
       "id": "MAPSEC_LAVENDER_TOWN",
-      "name": "LAVENDER TOWN",
+      "name": "PAFOS",
       "x": 18,
       "y": 6,
       "width": 1,
@@ -306,7 +306,7 @@
     },
     {
       "id": "MAPSEC_VERMILION_CITY",
-      "name": "VERMILION CITY",
+      "name": "LEMESOS",
       "x": 14,
       "y": 9,
       "width": 1,
@@ -314,7 +314,7 @@
     },
     {
       "id": "MAPSEC_CELADON_CITY",
-      "name": "CELADON CITY",
+      "name": "AGIA NAPA",
       "x": 11,
       "y": 6,
       "width": 1,
@@ -322,7 +322,7 @@
     },
     {
       "id": "MAPSEC_FUCHSIA_CITY",
-      "name": "FUCHSIA CITY",
+      "name": "POLIS",
       "x": 12,
       "y": 12,
       "width": 1,
@@ -330,7 +330,7 @@
     },
     {
       "id": "MAPSEC_CINNABAR_ISLAND",
-      "name": "CINNABAR ISLAND",
+      "name": "KARPASIA",
       "x": 4,
       "y": 14,
       "width": 1,
@@ -338,7 +338,7 @@
     },
     {
       "id": "MAPSEC_INDIGO_PLATEAU",
-      "name": "INDIGO PLATEAU",
+      "name": "MT. OLYMPOS",
       "x": 2,
       "y": 3,
       "width": 1,
@@ -346,7 +346,7 @@
     },
     {
       "id": "MAPSEC_SAFFRON_CITY",
-      "name": "SAFFRON CITY",
+      "name": "LEFKOSIA",
       "x": 14,
       "y": 6,
       "width": 1,
@@ -572,7 +572,7 @@
     },
     {
       "id": "MAPSEC_VIRIDIAN_FOREST",
-      "name": "VIRIDIAN FOREST",
+      "name": "MACHAIRAS WOODS",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -580,7 +580,7 @@
     },
     {
       "id": "MAPSEC_MT_MOON",
-      "name": "MT. MOON",
+      "name": "COPPER MINE",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -588,7 +588,7 @@
     },
     {
       "id": "MAPSEC_S_S_ANNE",
-      "name": "S.S. ANNE",
+      "name": "S.S. KYPRIS",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -613,7 +613,7 @@
     },
     {
       "id": "MAPSEC_DIGLETTS_CAVE",
-      "name": "DIGLETT'S CAVE",
+      "name": "NEOLITHIC DIG",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -621,7 +621,7 @@
     },
     {
       "id": "MAPSEC_KANTO_VICTORY_ROAD",
-      "name": "VICTORY ROAD",
+      "name": "OLYMPOS PASS",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -645,7 +645,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_MANSION",
-      "name": "POKéMON MANSION",
+      "name": "KANTARA CASTLE",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -653,7 +653,7 @@
     },
     {
       "id": "MAPSEC_KANTO_SAFARI_ZONE",
-      "name": "SAFARI ZONE",
+      "name": "AKAMAS PARK",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -669,7 +669,7 @@
     },
     {
       "id": "MAPSEC_ROCK_TUNNEL",
-      "name": "ROCK TUNNEL",
+      "name": "PENTADAKTYLOS",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -677,7 +677,7 @@
     },
     {
       "id": "MAPSEC_SEAFOAM_ISLANDS",
-      "name": "SEAFOAM ISLANDS",
+      "name": "GRECO SEA CAVES",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -685,7 +685,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_TOWER",
-      "name": "POKéMON TOWER",
+      "name": "TOMBS OF KINGS",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -693,7 +693,7 @@
     },
     {
       "id": "MAPSEC_CERULEAN_CAVE",
-      "name": "CERULEAN CAVE",
+      "name": "AVAKAS GORGE",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -701,7 +701,7 @@
     },
     {
       "id": "MAPSEC_POWER_PLANT",
-      "name": "POWER PLANT",
+      "name": "SOLAR PLANT",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -1134,7 +1134,7 @@
     },
     {
       "id": "MAPSEC_SPECIAL_AREA",
-      "name": "CELADON DEPT.",
+      "name": "AGIA NAPA DEPT.",
       "x": 0,
       "y": 0,
       "width": 0,

@@ -1,10 +1,10 @@
 Route11_EastEntrance_2F_Text_GiveItemfinderIfCaught30::
     .string "Hi! Remember me?\n"
-    .string "I'm one of PROF. OAK's AIDES.\p"
+    .string "I'm one of PROF. ELIA's AIDES.\p"
     .string "If your POKéDEX has complete data\n"
     .string "on {STR_VAR_1} species, I'm supposed to\l"
     .string "give you a reward.\p"
-    .string "PROF. OAK entrusted me with the\n"
+    .string "PROF. ELIA entrusted me with the\n"
     .string "{STR_VAR_2} for you.\p"
     .string "So, {PLAYER}, let me ask you.\p"
     .string "Have you gathered data on at least\n"
@@ -45,8 +45,8 @@ Route11_EastEntrance_2F_Text_WhatABreathtakingView::
 Route11_EastEntrance_2F_Text_RockTunnelGoodRouteToLavender::
     .string "Let's see what the binoculars have\n"
     .string "to show…\p"
-    .string "To get to LAVENDER TOWN from\n"
-    .string "CERULEAN CITY…\p"
-    .string "ROCK TUNNEL appears to be a good\n"
+    .string "To get to PAFOS from\n"
+    .string "KERYNEIA…\p"
+    .string "PENTADAKTYLOS seems a good\n"
     .string "route to take.$"
 

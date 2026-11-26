@@ -14,7 +14,7 @@ Route5_SouthEntrance_Text_ThanksIllShareTeaWithGuards::
     .string "Glug, glug…\l"
     .string "… …\l"
     .string "Gulp…\l"
-    .string "If you want to go to SAFFRON\l"
+    .string "If you want to go to LEFKOSIA\l"
     .string "CITY…\l"
     .string "… …\l"
     .string "You can go on through.\p"

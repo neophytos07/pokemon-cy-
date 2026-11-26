@@ -1,13 +1,12 @@
 VermilionCity_Gym_Text_LtSurgeIntro::
-    .string "Hey, kid! What do you think you're\n"
-    .string "doing here?\p"
-    .string "You won't live long in combat!\n"
-    .string "Not with your puny power!\p"
-    .string "I tell you, kid, electric POKéMON\n"
-    .string "saved me during the war!\p"
-    .string "They zapped my enemies into\n"
-    .string "paralysis!\p"
-    .string "The same as I'll do to you!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "Hey, kid! The name's LAMBROS!\p"
+    .string "It means “shining,” like the\n"
+    .string "lightning over LEMESOS bay!\p"
+    .string "This port runs on sunshine and\n"
+    .string "power, re koumbáre!\p"
+    .string "My ELECTRIC POKéMON zapped every\n"
+    .string "sailor who docked here.\p"
+    .string "I'll do the same to you!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 VermilionCity_Gym_Text_LtSurgePostBattle::
     .string "A little word of advice, kid!\p"
@@ -25,7 +24,7 @@ VermilionCity_Gym_Text_ExplainThunderBadgeTakeThis::
 
 VermilionCity_Gym_Text_ReceivedTM34FromLtSurge::
     .string "{PLAYER} received TM34\n"
-    .string "from LT. SURGE.$"
+    .string "from LAMBROS.$"
 
 VermilionCity_Gym_Text_ExplainTM34::
     .string "TM34 contains SHOCK WAVE!\p"
@@ -40,7 +39,7 @@ VermilionCity_Gym_Text_LtSurgeDefeat::
     .string "Fine, then, take the THUNDERBADGE!$"
 
 VermilionCity_Gym_Text_TuckerIntro::
-    .string "When I was in the Army, LT. SURGE\n"
+    .string "When I was in the Army, LAMBROS\n"
     .string "was my strict CO.\p"
     .string "He was a hard taskmaster.$"
 
@@ -50,7 +49,7 @@ VermilionCity_Gym_Text_TuckerDefeat::
 
 VermilionCity_Gym_Text_TuckerPostBattle::
     .string "It's not easy opening that door.\p"
-    .string "LT. SURGE was always famous for\n"
+    .string "LAMBROS was always famous for\n"
     .string "his cautious nature in the Army.$"
 
 VermilionCity_Gym_Text_BailyIntro::
@@ -63,7 +62,7 @@ VermilionCity_Gym_Text_BailyDefeat::
 
 VermilionCity_Gym_Text_BailyPostBattle::
     .string "Okay, I'll talk!\p"
-    .string "LT. SURGE said he hid door\n"
+    .string "LAMBROS said he hid door\n"
     .string "switches inside something.$"
 
 VermilionCity_Gym_Text_DwayneIntro::
@@ -75,7 +74,7 @@ VermilionCity_Gym_Text_DwayneDefeat::
     .string "Surprised me!$"
 
 VermilionCity_Gym_Text_DwaynePostBattle::
-    .string "LT. SURGE installed the traps in\n"
+    .string "LAMBROS installed the traps in\n"
     .string "the GYM himself.\p"
     .string "He set up double locks everywhere.\n"
     .string "Let me give you a hint.\p"
@@ -85,7 +84,7 @@ VermilionCity_Gym_Text_DwaynePostBattle::
 VermilionCity_Gym_Text_GymGuyAdvice::
     .string "Yo!\n"
     .string "Champ in the making!\p"
-    .string "LT. SURGE has a nickname.\p"
+    .string "LAMBROS has a nickname.\p"
     .string "People refer to him as the\n"
     .string "Lightning American!\p"
     .string "He's an expert on electric\n"
@@ -93,7 +92,7 @@ VermilionCity_Gym_Text_GymGuyAdvice::
     .string "BIRD/WATER-type POKéMON match\n"
     .string "poorly against the ELECTRIC type.\p"
     .string "Beware of paralysis, too.\p"
-    .string "LT. SURGE is very cautious.\p"
+    .string "LAMBROS is very cautious.\p"
     .string "He's locked himself in, so it won't\n"
     .string "be easy getting to him.$"
 
@@ -102,14 +101,14 @@ VermilionCity_Gym_Text_GymGuyPostVictory::
     .string "That match was electric!$"
 
 VermilionCity_Gym_Text_GymStatue::
-    .string "VERMILION POKéMON GYM\n"
-    .string "LEADER: LT. SURGE\p"
+    .string "LEMESOS POKéMON GYM\n"
+    .string "LEADER: LAMBROS\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}$"
 
 VermilionCity_Gym_Text_GymStatuePlayerWon::
-    .string "VERMILION POKéMON GYM\n"
-    .string "LEADER: LT. SURGE\p"
+    .string "LEMESOS POKéMON GYM\n"
+    .string "LEADER: LAMBROS\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 

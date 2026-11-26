@@ -585,78 +585,88 @@ static const u8 *const sControlsGuide_Pages2And3_Strings[CONTROLS_GUIDE_STRINGS_
     gControlsGuide_Text_LRButtons
 };
 
+static const u8 sKyName_M0[] = _("ANDREAS");
+static const u8 sKyName_M1[] = _("NICOS");
+static const u8 sKyName_M2[] = _("GIORGOS");
+static const u8 sKyName_M3[] = _("MARIOS");
+static const u8 sKyName_M4[] = _("STELIOS");
+static const u8 sKyName_M5[] = _("SAVVAS");
+static const u8 sKyName_M6[] = _("PAMBOS");
+static const u8 sKyName_M7[] = _("SOTIRIS");
+static const u8 sKyName_M8[] = _("ANTONIS");
+static const u8 sKyName_M9[] = _("COSTAS");
+static const u8 sKyName_M10[] = _("LOUKAS");
+static const u8 sKyName_M11[] = _("TASOS");
+static const u8 sKyName_M12[] = _("YIANNIS");
+static const u8 sKyName_M13[] = _("KLEO");
+static const u8 sKyName_M14[] = _("LAKIS");
+static const u8 sKyName_M15[] = _("MEHMET");
 static const u8 *const sMaleNameChoices[] =
 {
-#if defined(FIRERED)
-    gNameChoice_Red,
-    gNameChoice_Fire,
-    gNameChoice_Ash,
-    gNameChoice_Kene,
-    gNameChoice_Geki,
-#elif defined(LEAFGREEN)
-    gNameChoice_Green,
-    gNameChoice_Leaf,
-    gNameChoice_Gary,
-    gNameChoice_Kaz,
-    gNameChoice_Toru,
-#endif
-    gNameChoice_Jak,
-    gNameChoice_Janne,
-    gNameChoice_Jonn,
-    gNameChoice_Kamon,
-    gNameChoice_Karl,
-    gNameChoice_Taylor,
-    gNameChoice_Oscar,
-    gNameChoice_Hiro,
-    gNameChoice_Max,
-    gNameChoice_Jon,
-    gNameChoice_Ralph,
-    gNameChoice_Kay,
-    gNameChoice_Tosh,
-    gNameChoice_Roak
+    sKyName_M0,
+    sKyName_M1,
+    sKyName_M2,
+    sKyName_M3,
+    sKyName_M4,
+    sKyName_M5,
+    sKyName_M6,
+    sKyName_M7,
+    sKyName_M8,
+    sKyName_M9,
+    sKyName_M10,
+    sKyName_M11,
+    sKyName_M12,
+    sKyName_M13,
+    sKyName_M14,
+    sKyName_M15,
 };
 
+static const u8 sKyName_F0[] = _("ELENI");
+static const u8 sKyName_F1[] = _("MARIA");
+static const u8 sKyName_F2[] = _("ANNA");
+static const u8 sKyName_F3[] = _("CHRYSO");
+static const u8 sKyName_F4[] = _("DESPO");
+static const u8 sKyName_F5[] = _("ANDRIA");
+static const u8 sKyName_F6[] = _("STELLA");
+static const u8 sKyName_F7[] = _("KATIA");
+static const u8 sKyName_F8[] = _("SOTIRIA");
+static const u8 sKyName_F9[] = _("ELLI");
+static const u8 sKyName_F10[] = _("AYSE");
+static const u8 sKyName_F11[] = _("ANTRI");
+static const u8 sKyName_F12[] = _("XENIA");
+static const u8 sKyName_F13[] = _("EFI");
+static const u8 sKyName_F14[] = _("MYRTO");
+static const u8 sKyName_F15[] = _("RODOULA");
 static const u8 *const sFemaleNameChoices[] =
 {
-#if defined(FIRERED)
-    gNameChoice_Red,
-    gNameChoice_Fire,
-#elif defined(LEAFGREEN)
-    gNameChoice_Green,
-    gNameChoice_Leaf,
-#endif
-    gNameChoice_Omi,
-    gNameChoice_Jodi,
-    gNameChoice_Amanda,
-    gNameChoice_Hillary,
-    gNameChoice_Makey,
-    gNameChoice_Michi,
-    gNameChoice_Paula,
-    gNameChoice_June,
-    gNameChoice_Cassie,
-    gNameChoice_Rey,
-    gNameChoice_Seda,
-    gNameChoice_Kiko,
-    gNameChoice_Mina,
-    gNameChoice_Norie,
-    gNameChoice_Sai,
-    gNameChoice_Momo,
-    gNameChoice_Suzi
+    sKyName_F0,
+    sKyName_F1,
+    sKyName_F2,
+    sKyName_F3,
+    sKyName_F4,
+    sKyName_F5,
+    sKyName_F6,
+    sKyName_F7,
+    sKyName_F8,
+    sKyName_F9,
+    sKyName_F10,
+    sKyName_F11,
+    sKyName_F12,
+    sKyName_F13,
+    sKyName_F14,
+    sKyName_F15,
 };
 
+static const u8 sKyName_R0[] = _("PANIKOS");
+static const u8 sKyName_R1[] = _("STAVROS");
+static const u8 sKyName_R2[] = _("MIKIS");
+static const u8 sKyName_R3[] = _("KOULIS");
 static const u8 *const sRivalNameChoices[] =
 {
-#if defined(FIRERED)
-    gNameChoice_Green,
-    gNameChoice_Gary,
-    gNameChoice_Kaz,
-    gNameChoice_Toru
-#elif defined(LEAFGREEN)
-    gNameChoice_Red,
-    gNameChoice_Ash,
-    gNameChoice_Kene,
-    gNameChoice_Geki
-#endif
+    sKyName_R0,
+    sKyName_R1,
+    sKyName_R2,
+    sKyName_R3,
 };
 
 enum

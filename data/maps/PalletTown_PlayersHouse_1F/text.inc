@@ -1,25 +1,29 @@
 PalletTown_PlayersHouse_1F_Text_AllBoysLeaveOakLookingForYou::
     .string "MOM: …Right.\n"
     .string "All boys leave home someday.\l"
-    .string "It said so on TV.\p"
-    .string "Oh, yes. PROF. OAK, next door, was\n"
+    .string "Just like your father did.\p"
+    .string "Here, take some koulourákia for\n"
+    .string "the road. Don't argue!\p"
+    .string "Oh, and PROF. ELIA next door was\n"
     .string "looking for you.$"
 
 PalletTown_PlayersHouse_1F_Text_AllGirlsLeaveOakLookingForYou::
     .string "MOM: …Right.\n"
-    .string "All girls dream of traveling.\l"
-    .string "It said so on TV.\p"
-    .string "Oh, yes. PROF. OAK, next door, was\n"
+    .string "All girls leave home someday.\l"
+    .string "Just like I did, years ago.\p"
+    .string "Here, take some koulourákia for\n"
+    .string "the road. Don't argue!\p"
+    .string "Oh, and PROF. ELIA next door was\n"
     .string "looking for you.$"
 
 PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest::
-    .string "MOM: {PLAYER}!\n"
+    .string "MOM: {PLAYER}! Ela, sit!\n"
     .string "You should take a quick rest.$"
 
 PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare::
     .string "MOM: Oh, good! You and your\n"
     .string "POKéMON are looking great.\l"
-    .string "Take care now!$"
+    .string "Call your mother sometimes, eh?$"
 
 PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad::
     .string "There's a movie on TV.\n"

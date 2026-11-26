@@ -140,7 +140,7 @@ OneIsland_PokemonCenter_1F_Text_CelioOhReallyEhehe::
 OneIsland_PokemonCenter_1F_Text_BillWeShouldHeadBackToKanto::
     .string "BILL: Well, there you have it.\n"
     .string "I'm finished with the job.\l"
-    .string "We should head back to KANTO.\p"
+    .string "We should head back to KYPROS.\p"
     .string "CELIO, I'll be seeing you again.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPromiseIllShowYouAroundSometime::
@@ -296,7 +296,7 @@ OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
 
 OneIsland_PokemonCenter_1F_Text_BillsHometownInGoldenrod::
     .string "By the way, {PLAYER}, you're from\n"
-    .string "PALLET TOWN, aren't you?\p"
+    .string "LEFKARA, aren't you?\p"
     .string "I've heard that it's a quiet and\n"
     .string "pleasant place.\p"
     .string "BILL's hometown is GOLDENROD CITY,\n"
@@ -314,7 +314,7 @@ OneIsland_PokemonCenter_1F_Text_BillCantStomachMilk::
 OneIsland_PokemonCenter_1F_Text_CameFromPalletDontKnowIt::
     .string "Oh, you're a stranger here!\n"
     .string "Hi! Where did you come from?\p"
-    .string "…PALLET TOWN?\n"
+    .string "…LEFKARA?\n"
     .string "I don't know it!$"
 
 OneIsland_PokemonCenter_1F_Text_EnormousVolcanoOnIsland::
@@ -343,13 +343,13 @@ OneIsland_PokemonCenter_1F_Text_MachineUnderAdjustment::
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKanto::
     .string "Network Machine\n"
     .string "Link Level 1\p"
-    .string "Link established with the KANTO\n"
+    .string "Link established with the KYPROS\n"
     .string "region.$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKantoAndHoenn::
     .string "Network Machine\n"
     .string "Link Level 2\p"
-    .string "Link established with the KANTO\n"
+    .string "Link established with the KYPROS\n"
     .string "and HOENN regions.$"
 
 OneIsland_PokemonCenter_1F_Text_ObtainedTriPass::

@@ -14,16 +14,16 @@ LavenderTown_Text_TownKnownAsMonGraveSite::
     .string "This town is known as the grave\n"
     .string "site of POKéMON.\p"
     .string "Memorial services are held in\n"
-    .string "POKéMON TOWER.$"
+    .string "TOMBS OF KINGS.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-    .string "Ghosts appeared in POKéMON TOWER.\p"
+    .string "Ghosts appeared in TOMBS OF KINGS.\p"
     .string "I think they're the spirits of\n"
     .string "POKéMON that the ROCKETS killed.$"
 
 LavenderTown_Text_TownSign::
-    .string "LAVENDER TOWN\n"
-    .string "The Noble Purple Town$"
+    .string "PAFOS\n"
+    .string "Where Aphrodite Rose from the Sea$"
 
 LavenderTown_Text_SilphScopeNotice::
     .string "New SILPH SCOPE!\n"
@@ -31,10 +31,10 @@ LavenderTown_Text_SilphScopeNotice::
     .string "SILPH CO.$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
-    .string "LAVENDER VOLUNTEER\n"
+    .string "PAFOS VOLUNTEER\n"
     .string "POKéMON HOUSE$"
 
 LavenderTown_Text_PokemonTowerSign::
-    .string "POKéMON TOWER\n"
+    .string "TOMBS OF KINGS\n"
     .string "Becalm the Spirits of POKéMON$"
 

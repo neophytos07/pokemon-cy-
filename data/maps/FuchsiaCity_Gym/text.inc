@@ -1,15 +1,13 @@
 FuchsiaCity_Gym_Text_KogaIntro::
-    .string "KOGA: Fwahahaha!\p"
-    .string "A mere child like you dares to\n"
-    .string "challenge me?\p"
-    .string "The very idea makes me shiver\n"
-    .string "with mirth!\p"
-    .string "Very well, I shall show you true\n"
-    .string "terror as a ninja master.\p"
-    .string "Poison brings steady doom.\n"
-    .string "Sleep renders foes helpless.\p"
-    .string "Despair to the creeping horror of\n"
-    .string "POISON-type POKéMON!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "Fwahahaha!\p"
+    .string "I am AKAMAS, named for the hero\n"
+    .string "who sailed here after TROY fell.\p"
+    .string "The wild peninsula beyond POLIS\n"
+    .string "bears our name too.\p"
+    .string "In its thorny brush, my POISON\n"
+    .string "POKéMON lie in wait…\p"
+    .string "Can you endure the sting of\n"
+    .string "the AKAMAS? Hoo hah!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 FuchsiaCity_Gym_Text_KogaDefeat::
     .string "Humph!\n"
@@ -34,7 +32,7 @@ FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
 
 FuchsiaCity_Gym_Text_ReceivedTM06FromKoga::
     .string "{PLAYER} received TM06\n"
-    .string "from KOGA.$"
+    .string "from AKAMAS.$"
 
 FuchsiaCity_Gym_Text_KogaExplainTM06::
     .string "Sealed within that TM06 lies\n"
@@ -73,7 +71,7 @@ FuchsiaCity_Gym_Text_KirkDefeat::
 FuchsiaCity_Gym_Text_KirkPostBattle::
     .string "Even though I've lost, I will keep\n"
     .string "training according to the teachings\l"
-    .string "of KOGA, my ninja master.$"
+    .string "of AKAMAS, my ninja master.$"
 
 FuchsiaCity_Gym_Text_NateIntro::
     .string "Let's see you beat my special\n"
@@ -89,7 +87,7 @@ FuchsiaCity_Gym_Text_NatePostBattle::
 FuchsiaCity_Gym_Text_PhilIntro::
     .string "Stop right there!\p"
     .string "The famed invisible walls of\n"
-    .string "FUCHSIA GYM have you frustrated?$"
+    .string "POLIS GYM have you frustrated?$"
 
 FuchsiaCity_Gym_Text_PhilDefeat::
     .string "Whoa!\n"
@@ -103,7 +101,7 @@ FuchsiaCity_Gym_Text_PhilPostBattle::
 
 FuchsiaCity_Gym_Text_EdgarIntro::
     .string "I also study the way of the ninja\n"
-    .string "with Master KOGA!\p"
+    .string "with Master AKAMAS!\p"
     .string "Ninja have a long history of using\n"
     .string "animals!$"
 
@@ -114,7 +112,7 @@ FuchsiaCity_Gym_Text_EdgarPostBattle::
     .string "I still have much to learn.$"
 
 FuchsiaCity_Gym_Text_ShawnIntro::
-    .string "Master KOGA comes from a long line\n"
+    .string "AKAMAS comes from a long line\n"
     .string "of ninjas.\p"
     .string "What did you descend from?$"
 
@@ -131,9 +129,9 @@ FuchsiaCity_Gym_Text_ShawnPostBattle::
 FuchsiaCity_Gym_Text_GymGuyAdvice::
     .string "Yo!\n"
     .string "Champ in the making!\p"
-    .string "FUCHSIA GYM is a tricked-up place.\n"
+    .string "POLIS GYM is a tricked-up place.\n"
     .string "It's riddled with invisible walls!\p"
-    .string "KOGA might appear close, but he's\n"
+    .string "AKAMAS might appear close, but he's\n"
     .string "blocked off.\p"
     .string "You have to find gaps in the walls\n"
     .string "to reach him.$"
@@ -143,14 +141,14 @@ FuchsiaCity_Gym_Text_GymGuyPostVictory::
     .string "even now!$"
 
 FuchsiaCity_Gym_Text_GymStatue::
-    .string "FUCHSIA POKéMON GYM\n"
-    .string "LEADER: KOGA\p"
+    .string "POLIS POKéMON GYM\n"
+    .string "LEADER: AKAMAS\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
-    .string "FUCHSIA POKéMON GYM\n"
-    .string "LEADER: KOGA\p"
+    .string "POLIS POKéMON GYM\n"
+    .string "LEADER: AKAMAS\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 

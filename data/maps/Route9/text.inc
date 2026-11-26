@@ -22,14 +22,14 @@ Route9_Text_ChrisPostBattle::
     .string "Keep walking!$"
 
 Route9_Text_DrewIntro::
-    .string "I'm taking the ROCK TUNNEL to\n"
-    .string "go to LAVENDER…$"
+    .string "I'm taking the PENTADAKTYLOS to\n"
+    .string "go to PAFOS…$"
 
 Route9_Text_DrewDefeat::
     .string "Can't measure up…$"
 
 Route9_Text_DrewPostBattle::
-    .string "Are you off to ROCK TUNNEL, too?$"
+    .string "Are you off to PENTADAKTYLOS, too?$"
 
 Route9_Text_CaitlinIntro::
     .string "Don't you dare patronize me!$"
@@ -102,5 +102,5 @@ Route9_Text_ConnerPostBattle::
 
 Route9_Text_RouteSign::
     .string "ROUTE 9\n"
-    .string "CERULEAN CITY - ROCK TUNNEL$"
+    .string "KERYNEIA - PENTADAKTYLOS$"
 

@@ -4,7 +4,7 @@ FuchsiaCity_Text_DidYouTrySafariGame::
     .string "can only be caught there.$"
 
 FuchsiaCity_Text_SafariZoneZooInFront::
-    .string "The SAFARI ZONE has a zoo in front\n"
+    .string "The AKAMAS PARK has a zoo in front\n"
     .string "of the entrance.\p"
     .string "Out back is the SAFARI GAME for\n"
     .string "catching POKéMON.$"
@@ -20,29 +20,29 @@ FuchsiaCity_Text_ItemBallInThere::
     .string "…Huh? That's a POKéMON?$"
 
 FuchsiaCity_Text_CitySign::
-    .string "FUCHSIA CITY\n"
-    .string "Behold! It's Passion Pink!$"
+    .string "POLIS\n"
+    .string "Gateway to the Wild AKAMAS$"
 
 FuchsiaCity_Text_SafariZoneSign::
     .string "POKéMON PARADISE\n"
-    .string "SAFARI ZONE$"
+    .string "AKAMAS PARK$"
 
 FuchsiaCity_Text_SafariGameSign::
     .string "SAFARI GAME\n"
     .string "POKéMON-U-CATCH!$"
 
 FuchsiaCity_Text_WardensHomeSign::
-    .string "SAFARI ZONE\n"
+    .string "AKAMAS PARK\n"
     .string "WARDEN'S HOME$"
 
 FuchsiaCity_Text_SafariZoneOfficeSign::
     .string "POKéMON PARADISE!\n"
-    .string "Welcome to the SAFARI ZONE!\l"
-    .string "SAFARI ZONE OFFICE$"
+    .string "Welcome to the AKAMAS PARK!\l"
+    .string "AKAMAS PARK OFFICE$"
 
 FuchsiaCity_Text_GymSign::
-    .string "FUCHSIA CITY POKéMON GYM\n"
-    .string "LEADER: KOGA\l"
+    .string "POLIS POKéMON GYM\n"
+    .string "LEADER: AKAMAS\l"
     .string "The Poisonous Ninja Master$"
 
 FuchsiaCity_Text_ChanseySign::
