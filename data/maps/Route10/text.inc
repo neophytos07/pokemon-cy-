@@ -76,7 +76,7 @@ Route10_Text_CarolPostBattle::
 
 Route10_Text_RockTunnelDetourToLavender::
     .string "PENTADAKTYLOS\n"
-    .string "Detour to PAFOS$"
+    .string "Detour to AMMOCHOSTOS$"
 
 Route10_Text_RockTunnel::
     .string "PENTADAKTYLOS$"

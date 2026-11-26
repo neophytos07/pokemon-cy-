@@ -11,14 +11,14 @@ PalletTown_Text_OakGrassUnsafeNeedMon::
     .string "Here, come with me!$"
 
 PalletTown_Text_RaisingMonsToo::
-    .string "I'm raising POKéMON, too.\p"
-    .string "When they get strong, they can\n"
-    .string "protect me.$"
+    .string "Ela! I'm raising POKéMON too.\p"
+    .string "When they get strong, they'll\n"
+    .string "protect me. Étsi en!$"
 
 PalletTown_Text_CanStoreItemsAndMonsInPC::
-    .string "Technology is incredible!\p"
-    .string "You can now store and recall items\n"
-    .string "and POKéMON as data via PC.$"
+    .string "Aman, technology! Pellára!\p"
+    .string "You can store items and POKéMON\n"
+    .string "as data in a PC now!$"
 
 PalletTown_Text_OakPokemonResearchLab::
     .string "ELIA POKéMON RESEARCH LAB$"
@@ -30,8 +30,8 @@ PalletTown_Text_RivalsHouse::
     .string "{RIVAL}'s house$"
 
 PalletTown_Text_TownSign::
-    .string "LEFKARA\n"
-    .string "Village of Lace and Silver$"
+    .string "KOUKLIA\n"
+    .string "Where Aphrodite's Temple Stands$"
 
 PalletTown_Text_OakLetMeSeePokedex::
     .string "ELIA: Ah, {PLAYER}!\n"

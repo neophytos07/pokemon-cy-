@@ -2,12 +2,11 @@ CeladonCity_Gym_Text_ErikaIntro::
     .string "Kalós írtes. I am DAFNI.\p"
     .string "My name means laurel, the leaf\n"
     .string "the ancients wove into crowns.\p"
-    .string "Everyone comes to AGIA NAPA for\n"
-    .string "the beaches and the nightlife…\p"
-    .string "But I prefer the sea lilies that\n"
-    .string "bloom quietly in the dunes.\p"
+    .string "MORFOU is famous for its orange\n"
+    .string "groves. In spring, the whole town\l"
+    .string "smells of blossom.\p"
     .string "My GRASS POKéMON are just as\n"
-    .string "tough as they are pretty.\p"
+    .string "tough as they are fragrant.\p"
     .string "I will not lose easily!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 CeladonCity_Gym_Text_ErikaDefeat::
@@ -122,7 +121,7 @@ CeladonCity_Gym_Text_LoriPostBattle::
     .string "especially if I have to battle.$"
 
 CeladonCity_Gym_Text_MaryIntro::
-    .string "Welcome to AGIA NAPA GYM!\p"
+    .string "Welcome to MORFOU GYM!\p"
     .string "You'd better not underestimate\n"
     .string "the nice ladies here.$"
 
@@ -135,13 +134,13 @@ CeladonCity_Gym_Text_MaryPostBattle::
     .string "Wait until next time!$"
 
 CeladonCity_Gym_Text_GymStatue::
-    .string "AGIA NAPA POKéMON GYM\n"
+    .string "MORFOU POKéMON GYM\n"
     .string "LEADER: DAFNI\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}$"
 
 CeladonCity_Gym_Text_GymStatuePlayerWon::
-    .string "AGIA NAPA POKéMON GYM\n"
+    .string "MORFOU POKéMON GYM\n"
     .string "LEADER: DAFNI\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"

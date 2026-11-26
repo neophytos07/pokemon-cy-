@@ -9,7 +9,7 @@ LavenderTown_House1_Text_RocketsKilledCubonesMother::
     .string "TEAM ROCKET.$"
 
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
-    .string "The ghost of TOMBS OF KINGS is\n"
+    .string "The ghost of SALAMIS TOMBS is\n"
     .string "gone!\p"
     .string "Someone must have soothed its\n"
     .string "restless spirit!$"

@@ -1,15 +1,15 @@
 ViridianCity_Text_CanCarryMonsAnywhere::
-    .string "Those POKé BALLS at your waist!\n"
-    .string "You have POKéMON, don't you?\p"
-    .string "It's great that you can carry and\n"
-    .string "use POKéMON anytime, anywhere.$"
+    .string "Inda pou kámneis? Those POKé BALLS\n"
+    .string "at your waist! You have POKéMON!\p"
+    .string "It's great that you can carry\n"
+    .string "POKéMON anytime, anywhere.$"
 
 ViridianCity_Text_GymClosedWonderWhoLeaderIs::
     .string "This POKéMON GYM is always closed.\p"
     .string "I wonder who the LEADER is?$"
 
 ViridianCity_Text_ViridiansGymLeaderReturned::
-    .string "LARNAKA GYM's LEADER returned!$"
+    .string "PAFOS GYM's LEADER returned!$"
 
 ViridianCity_Text_WantToKnowAboutCaterpillarMons::
     .string "You want to know about the two\n"
@@ -25,16 +25,15 @@ ViridianCity_Text_ExplainCaterpieWeedle::
     .string "stabbed by WEEDLE's POISON STING.$"
 
 ViridianCity_Text_GrandpaHasntHadCoffeeYet::
-    .string "Oh, Grandpa!\n"
-    .string "Don't be so mean!\p"
-    .string "I'm so sorry.\n"
-    .string "He hasn't had his coffee yet.$"
+    .string "Pappoú! Don't be so grumpy!\p"
+    .string "I'm so sorry. He hasn't had his\n"
+    .string "kafés yet. Then he's an angel.$"
 
 ViridianCity_Text_GoShoppingInPewterOccasionally::
-    .string "I go shopping in KOURION\n"
+    .string "I go shopping in POLIS\n"
     .string "occasionally.\p"
     .string "I have to take the winding trail in\n"
-    .string "MACHAIRAS WOODS when I go.$"
+    .string "PAFOS FOREST when I go.$"
 
 ViridianCity_Text_ThisIsPrivateProperty::
     .string "I absolutely forbid you from\n"
@@ -100,8 +99,8 @@ ViridianCity_Text_TooBusyForTeachyTV::
     .string "be ill spent…$"
 
 ViridianCity_Text_CitySign::
-    .string "LARNAKA\n"
-    .string "City of the Salt Lake$"
+    .string "PAFOS\n"
+    .string "City of Mosaics and Kings$"
 
 ViridianCity_Text_CatchMonsForEasierBattles::
     .string "TRAINER TIPS\p"
@@ -118,8 +117,8 @@ ViridianCity_Text_MovesLimitedByPP::
     .string "POKéMON at a POKéMON CENTER.$"
 
 ViridianCity_Text_GymSign::
-    .string "LARNAKA POKéMON GYM$"
+    .string "PAFOS POKéMON GYM$"
 
 ViridianCity_Text_GymDoorsAreLocked::
-    .string "LARNAKA GYM's doors are locked…$"
+    .string "PAFOS GYM's doors are locked…$"
 

@@ -74,8 +74,8 @@ Route19_Text_AnyaDefeat::
 
 Route19_Text_AnyaPostBattle::
     .string "It's still a long way to go to\n"
-    .string "GRECO SEA CAVES…\p"
-    .string "I want to go back to POLIS…$"
+    .string "AKROTIRI CAVES…\p"
+    .string "I want to go back to LARNAKA…$"
 
 Route19_Text_AliceIntro::
     .string "Swimming's great!\n"
@@ -86,7 +86,7 @@ Route19_Text_AliceDefeat::
 
 Route19_Text_AlicePostBattle::
     .string "My boyfriend wanted to swim to\n"
-    .string "GRECO SEA CAVES.$"
+    .string "AKROTIRI CAVES.$"
 
 Route19_Text_AxleIntro::
     .string "Ahoy, there!\n"
@@ -115,7 +115,7 @@ Route19_Text_ConniePostBattle::
 
 Route19_Text_RouteSign::
     .string "SEA ROUTE 19\n"
-    .string "POLIS - GRECO SEA CAVES$"
+    .string "LARNAKA - AKROTIRI CAVES$"
 
 Route19_Text_LiaIntro::
     .string "LIA: I'm looking after my brother.\n"

@@ -45,7 +45,7 @@ Route11_EastEntrance_2F_Text_WhatABreathtakingView::
 Route11_EastEntrance_2F_Text_RockTunnelGoodRouteToLavender::
     .string "Let's see what the binoculars have\n"
     .string "to show…\p"
-    .string "To get to PAFOS from\n"
+    .string "To get to AMMOCHOSTOS from\n"
     .string "KERYNEIA…\p"
     .string "PENTADAKTYLOS seems a good\n"
     .string "route to take.$"

@@ -1,6 +1,6 @@
 SSAnne_2F_Room5_Text_HaveYouGoneToSafariZone::
-    .string "Have you gone to the AKAMAS PARK\n"
-    .string "in POLIS?\p"
+    .string "Have you gone to the SALT LAKE\n"
+    .string "in LARNAKA?\p"
     .string "There are many kinds of rare\n"
     .string "POKéMON.$"
 

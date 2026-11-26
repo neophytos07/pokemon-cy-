@@ -62,20 +62,20 @@ gFameCheckerFlavorText_Daisy3:: @ 0x81AD5A7
 
 gFameCheckerFlavorText_Daisy4:: @ 0x81AD608
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A girl from LEFKARA, DAISY,\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A girl from KOUKLIA, DAISY,\n"
 	.string "she enjoys TEA every day.\p"
-	.string "She visits the NAPA DEPT. STORE\n"
+	.string "She visits the MORFOU DEPT. STORE\n"
 	.string "to buy some TEA.$"
 
 gFameCheckerFlavorText_Daisy5:: @ 0x81AD69F
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The Spring POKéMON CONTEST's\n"
 	.string "Grand Champion is DAISY ELIA of\l"
-	.string "LEFKARA!$"
+	.string "KOUKLIA!$"
 
 gFameCheckerFlavorText_Brock0:: @ 0x81AD705
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}KOURION POKéMON GYM\n"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}POLIS POKéMON GYM\n"
 	.string "LEADER: PETROS\l"
 	.string "The Rock-Solid POKéMON TRAINER!$"
 
@@ -94,7 +94,7 @@ gFameCheckerFlavorText_Brock2:: @ 0x81AD840
 	.string "TRAINERS here.\p"
 	.string "They're all like BUG CATCHERS,\n"
 	.string "you know, just hobbyists.\p"
-	.string "But KOURION GYM's PETROS isn't like\n"
+	.string "But POLIS GYM's PETROS isn't like\n"
 	.string "that, not one bit.$"
 
 gFameCheckerFlavorText_Brock3:: @ 0x81AD908
@@ -108,7 +108,7 @@ gFameCheckerFlavorText_Brock4:: @ 0x81AD99A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hi, I'm excavating for fossils here\n"
 	.string "under COPPER MINE.\p"
-	.string "Sometimes, PETROS of KOURION GYM\n"
+	.string "Sometimes, PETROS of POLIS GYM\n"
 	.string "lends me a hand.$"
 
 gFameCheckerFlavorText_Brock5:: @ 0x81ADA27
@@ -188,7 +188,7 @@ gFameCheckerFlavorText_LtSurge5:: @ 0x81ADF6A
 
 gFameCheckerFlavorText_Erika0:: @ 0x81AE009
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}AGIA NAPA POKéMON GYM\n"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MORFOU POKéMON GYM\n"
 	.string "LEADER: DAFNI\l"
 	.string "The Nature-Loving Princess!$"
 
@@ -219,13 +219,13 @@ gFameCheckerFlavorText_Erika4:: @ 0x81AE1E5
 gFameCheckerFlavorText_Erika5:: @ 0x81AE247
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Rumor has it that if you peek into\n"
-	.string "AGIA NAPA GYM, you can often\l"
+	.string "MORFOU GYM, you can often\l"
 	.string "see DAFNI snoozing.$"
 
 gFameCheckerFlavorText_Koga0:: @ 0x81AE2B6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}POLIS POKéMON GYM\n"
-	.string "LEADER: AKAMAS\l"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LARNAKA POKéMON GYM\n"
+	.string "LEADER: FIDIAS\l"
 	.string "The Poisonous Ninja Master$"
 
 gFameCheckerFlavorText_Koga1:: @ 0x81AE31D
@@ -237,7 +237,7 @@ gFameCheckerFlavorText_Koga2:: @ 0x81AE37D
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Even though I've lost, I will keep\n"
 	.string "training according to the teachings\l"
-	.string "of AKAMAS, my ninja master.$"
+	.string "of FIDIAS, my ninja master.$"
 
 gFameCheckerFlavorText_Koga3:: @ 0x81AE407
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
@@ -248,16 +248,16 @@ gFameCheckerFlavorText_Koga3:: @ 0x81AE407
 
 gFameCheckerFlavorText_Koga4:: @ 0x81AE48D
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}AKAMAS is said to have a thorough\n"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}FIDIAS is said to have a thorough\n"
 	.string "knowledge of medicine.\p"
 	.string "He even concocts medicine to nurse\n"
 	.string "his POKéMON to health.$"
 
 gFameCheckerFlavorText_Koga5:: @ 0x81AE51B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The AKAMAS PARK's huge, wouldn't\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The SALT LAKE's huge, wouldn't\n"
 	.string "you say?\p"
-	.string "POLIS's GYM LEADER, AKAMAS, \n"
+	.string "LARNAKA's GYM LEADER, FIDIAS, \n"
 	.string "patrols the grounds every so often.\p"
 	.string "Thanks to him, we can play here\n"
 	.string "knowing that we're safe.$"
@@ -300,7 +300,7 @@ gFameCheckerFlavorText_Sabrina5:: @ 0x81AE841
 
 gFameCheckerFlavorText_Blaine0:: @ 0x81AE89E
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}KARPASIA POKéMON GYM\n"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}KOURION POKéMON GYM\n"
 	.string "LEADER: HAMBIS\l"
 	.string "The Hotheaded Quiz Master!$"
 
@@ -321,7 +321,7 @@ gFameCheckerFlavorText_Blaine2:: @ 0x81AE990
 
 gFameCheckerFlavorText_Blaine3:: @ 0x81AEA59
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}KARPASIA GYM's HAMBIS is quite the\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}KOURION GYM's HAMBIS is quite the\n"
 	.string "odd fellow.\p"
 	.string "He's lived on the island since way\n"
 	.string "before the LAB was built.$"
@@ -568,7 +568,7 @@ gFameCheckerFlavorText_MrFuji5:: @ 0x81AFDC4
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Editor: The shy MR. FUJI turned\n"
 	.string "down our interview requests.\p"
 	.string "He is a kindly man who is adored\n"
-	.string "and respected in PAFOS.$"
+	.string "and respected in AMMOCHOSTOS.$"
 
 gFameCheckerFlavorText_Giovanni0:: @ 0x81AFE68
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
@@ -601,7 +601,7 @@ gFameCheckerFlavorText_Giovanni3:: @ 0x81B0022
 gFameCheckerFlavorText_Giovanni4:: @ 0x81B00A6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Blow me away! GIOVANNI was the\n"
-	.string "GYM LEADER of LARNAKA?$"
+	.string "GYM LEADER of PAFOS?$"
 
 gFameCheckerFlavorText_Giovanni5:: @ 0x81B0106
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
@@ -685,10 +685,10 @@ gFameCheckerPersonQuote_Erika:: @ 0x81B0510
 	.string "Zzz…$"
 
 gFameCheckerPersonName_Koga:: @ 0x81B05C2
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}AKAMAS$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}FIDIAS$"
 
 gFameCheckerPersonQuote_Koga:: @ 0x81B05CD
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: AKAMAS\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: FIDIAS\n"
 	.string "To: {PLAYER}\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You and I, we must both set our\n"
 	.string "sights higher and work towards\l"
@@ -798,7 +798,7 @@ gFameCheckerPersonQuote_Giovanni:: @ 0x81B0BB5
 	.string "bettering myself, and none other.$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak0:: @ 0x81B0C45
-	.string "LEFKARA$"
+	.string "KOUKLIA$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak1::
 	.string "RESEARCH LAB$"
@@ -807,7 +807,7 @@ gFameCheckerFlavorTextOriginLocation_ProfOak2::
 	.string "RESEARCH LAB$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak3::
-	.string "LARNAKA$"
+	.string "PAFOS$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak4::
 	.string "POKéMON LEAGUE$"
@@ -825,22 +825,22 @@ gFameCheckerFlavorTextOriginLocation_Daisy2::
 	.string "WATER LABYRINTH$"
 
 gFameCheckerFlavorTextOriginLocation_Daisy3::
-	.string "LARNAKA$"
+	.string "PAFOS$"
 
 gFameCheckerFlavorTextOriginLocation_Daisy4::
-	.string "AGIA NAPA MANSION$"
+	.string "MORFOU MANSION$"
 
 gFameCheckerFlavorTextOriginLocation_Daisy5::
 	.string "FOUR ISLAND$"
 
 gFameCheckerFlavorTextOriginLocation_Brock0::
-	.string "KOURION$"
+	.string "POLIS$"
 
 gFameCheckerFlavorTextOriginLocation_Brock1::
-	.string "KOURION GYM$"
+	.string "POLIS GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Brock2::
-	.string "KOURION$"
+	.string "POLIS$"
 
 gFameCheckerFlavorTextOriginLocation_Brock3::
 	.string "ROUTE 4$"
@@ -849,7 +849,7 @@ gFameCheckerFlavorTextOriginLocation_Brock4::
 	.string "COPPER MINE$"
 
 gFameCheckerFlavorTextOriginLocation_Brock5::
-	.string "KOURION MUSEUM$"
+	.string "POLIS MUSEUM$"
 
 gFameCheckerFlavorTextOriginLocation_Misty0::
 	.string "KERYNEIA$"
@@ -861,7 +861,7 @@ gFameCheckerFlavorTextOriginLocation_Misty2::
 	.string "KERYNEIA GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Misty3::
-	.string "GRECO SEA CAVES$"
+	.string "AKROTIRI CAVES$"
 
 gFameCheckerFlavorTextOriginLocation_Misty4::
 	.string "KERYNEIA CAPE$"
@@ -888,40 +888,40 @@ gFameCheckerFlavorTextOriginLocation_LtSurge5::
 	.string "LEMESOS$"
 
 gFameCheckerFlavorTextOriginLocation_Erika0::
-	.string "AGIA NAPA$"
+	.string "MORFOU$"
 
 gFameCheckerFlavorTextOriginLocation_Erika1::
-	.string "AGIA NAPA GYM$"
+	.string "MORFOU GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Erika2::
-	.string "AGIA NAPA GYM$"
+	.string "MORFOU GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Erika3::
-	.string "AGIA NAPA GYM$"
+	.string "MORFOU GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Erika4::
-	.string "AGIA NAPA GYM$"
+	.string "MORFOU GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Erika5::
-	.string "AGIA NAPA MANSION$"
+	.string "MORFOU MANSION$"
 
 gFameCheckerFlavorTextOriginLocation_Koga0::
-	.string "POLIS$"
+	.string "LARNAKA$"
 
 gFameCheckerFlavorTextOriginLocation_Koga1::
-	.string "POLIS GYM$"
+	.string "LARNAKA GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Koga2::
-	.string "POLIS GYM$"
+	.string "LARNAKA GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Koga3::
-	.string "POLIS$"
+	.string "LARNAKA$"
 
 gFameCheckerFlavorTextOriginLocation_Koga4::
-	.string "POLIS$"
+	.string "LARNAKA$"
 
 gFameCheckerFlavorTextOriginLocation_Koga5::
-	.string "AKAMAS PARK$"
+	.string "SALT LAKE$"
 
 gFameCheckerFlavorTextOriginLocation_Sabrina0::
 	.string "LEFKOSIA$"
@@ -942,19 +942,19 @@ gFameCheckerFlavorTextOriginLocation_Sabrina5::
 	.string "LEFKOSIA GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine0::
-	.string "KARPASIA$"
+	.string "KOURION$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine1::
-	.string "KARPASIA GYM$"
+	.string "KOURION GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine2::
-	.string "KARPASIA GYM$"
+	.string "KOURION GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine3::
-	.string "KARPASIA$"
+	.string "KOURION$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine4::
-	.string "KARPASIA GYM$"
+	.string "KOURION GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine5::
 	.string "RESORT GORGEOUS$"
@@ -1023,7 +1023,7 @@ gFameCheckerFlavorTextOriginLocation_Lance2::
 	.string "LEFKOSIA$"
 
 gFameCheckerFlavorTextOriginLocation_Lance3::
-	.string "AGIA NAPA DEPT.$"
+	.string "MORFOU DEPT.$"
 
 gFameCheckerFlavorTextOriginLocation_Lance4::
 	.string "MT. OLYMPOS$"
@@ -1038,7 +1038,7 @@ gFameCheckerFlavorTextOriginLocation_Bill1::
 	.string "KERYNEIA$"
 
 gFameCheckerFlavorTextOriginLocation_Bill2::
-	.string "POLIS$"
+	.string "LARNAKA$"
 
 gFameCheckerFlavorTextOriginLocation_Bill3::
 	.string "ONE ISLAND$"
@@ -1050,22 +1050,22 @@ gFameCheckerFlavorTextOriginLocation_Bill5::
 	.string "ONE ISLAND$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji0::
-	.string "PAFOS$"
+	.string "AMMOCHOSTOS$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji1::
-	.string "TOMBS OF KINGS$"
+	.string "SALAMIS TOMBS$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji2::
-	.string "PAFOS$"
+	.string "AMMOCHOSTOS$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji3::
-	.string "PAFOS$"
+	.string "AMMOCHOSTOS$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji4::
-	.string "KARPASIA GYM$"
+	.string "KOURION GYM$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji5::
-	.string "KARPASIA$"
+	.string "KOURION$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni0::
 	.string "ROCKET HIDEOUT$"
@@ -1077,10 +1077,10 @@ gFameCheckerFlavorTextOriginLocation_Giovanni2::
 	.string "SILPH CO.$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni3::
-	.string "LARNAKA GYM$"
+	.string "PAFOS GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni4::
-	.string "LARNAKA GYM$"
+	.string "PAFOS GYM$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni5::
 	.string "ROCKET WAREHOUSE$"
@@ -1197,7 +1197,7 @@ gFameCheckerFlavorTextOriginObjectName_Koga0::
 	.string "SIGN$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga1::
-	.string "AKAMAS$"
+	.string "FIDIAS$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga2::
 	.string "KIRK$"
@@ -1375,7 +1375,7 @@ gFameCheckerFlavorTextOriginObjectName_Giovanni5::
 
 PokemonJournal_Text_SpecialFeatureBrock::
 	.string "POKéMON JOURNAL\p"
-	.string "Special Feature: KOURION GYM\n"
+	.string "Special Feature: POLIS GYM\n"
 	.string "LEADER PETROS!\p"
 	.string "PETROS rarely laughs, but they say\n"
 	.string "he can't stop once he starts.$"
@@ -1398,17 +1398,17 @@ PokemonJournal_Text_SpecialFeatureLtSurge::
 
 PokemonJournal_Text_SpecialFeatureErika::
 	.string "POKéMON JOURNAL\p"
-	.string "Special Feature: AGIA NAPA GYM\n"
+	.string "Special Feature: MORFOU GYM\n"
 	.string "LEADER DAFNI!\p"
 	.string "Rumor has it that if you peek into\n"
-	.string "AGIA NAPA GYM, you can often\l"
+	.string "MORFOU GYM, you can often\l"
 	.string "see DAFNI snoozing.$"
 
 PokemonJournal_Text_SpecialFeatureKoga::
 	.string "POKéMON JOURNAL\p"
-	.string "Special Feature: POLIS GYM\n"
-	.string "LEADER AKAMAS!\p"
-	.string "AKAMAS is said to have a thorough\n"
+	.string "Special Feature: LARNAKA GYM\n"
+	.string "LEADER FIDIAS!\p"
+	.string "FIDIAS is said to have a thorough\n"
 	.string "knowledge of medicine.\p"
 	.string "He even concocts medicine to nurse\n"
 	.string "his POKéMON to health.$"
@@ -1423,7 +1423,7 @@ PokemonJournal_Text_SpecialFeatureSabrina::
 
 PokemonJournal_Text_SpecialFeatureBlaine::
 	.string "POKéMON JOURNAL\p"
-	.string "Special Feature: KARPASIA GYM\n"
+	.string "Special Feature: KOURION GYM\n"
 	.string "LEADER HAMBIS!\p"
 	.string "HAMBIS is said to remove his dark\n"
 	.string "shades only when he is thinking up\l"
@@ -1475,7 +1475,7 @@ PokemonJournal_Text_SpecialFeatureDaisyOak::
 	.string "CONTEST Special!\p"
 	.string "The Spring POKéMON CONTEST's\n"
 	.string "Grand Champion is DAISY ELIA of\l"
-	.string "LEFKARA!$"
+	.string "KOUKLIA!$"
 
 PokemonJournal_Text_SpecialFeatureMrFuji::
 	.string "POKéMON JOURNAL\p"
@@ -1484,4 +1484,4 @@ PokemonJournal_Text_SpecialFeatureMrFuji::
 	.string "Editor: The shy MR. FUJI turned\n"
 	.string "down our interview requests.\p"
 	.string "He is a kindly man who is adored\n"
-	.string "and respected in PAFOS.$"
+	.string "and respected in AMMOCHOSTOS.$"

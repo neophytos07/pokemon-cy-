@@ -22,7 +22,7 @@ Route14_Text_MitchPostBattle::
 
 Route14_Text_BeckIntro::
     .string "They have TMs on sale at the\n"
-    .string "AGIA NAPA DEPT. STORE.\p"
+    .string "MORFOU DEPT. STORE.\p"
     .string "TMs aren't really rare, but not\n"
     .string "many people have HMs.$"
 
@@ -122,7 +122,7 @@ Route14_Text_MalikPostBattle::
 
 Route14_Text_RouteSign::
     .string "ROUTE 14\n"
-    .string "West to POLIS$"
+    .string "West to LARNAKA$"
 
 Route14_Text_KiriIntro::
     .string "KIRI: JAN, let's try really,\n"

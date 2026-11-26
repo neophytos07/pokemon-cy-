@@ -1,13 +1,14 @@
 PewterCity_Gym_Text_BrockIntro::
     .string "Kaliméra. I'm PETROS,\n"
-    .string "LEADER of the KOURION GYM.\p"
-    .string "The theater and mosaics of these\n"
-    .string "ruins have stood for millennia.\p"
-    .string "Earthquakes, wars, empires…\n"
-    .string "And still the stones endure.\p"
+    .string "LEADER of the POLIS GYM.\p"
+    .string "Beyond this town lie the sea cliffs\n"
+    .string "and gorges of the AKAMAS.\p"
+    .string "Waves have beaten those rocks for\n"
+    .string "a million years…\p"
+    .string "And still the stone endures.\n"
     .string "My ROCK POKéMON are the same.\p"
     .string "Let's see if you can crack stone\n"
-    .string "that has outlasted empires!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "that the sea itself couldn't!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 @ NOTE: This defeat text actually causes a buffer overflow. It's too long for the gDisplayedStringBattle
 @ buffer that it's put into, and it stomps all over the gBattleTextBuffs after, as well as the otherwise
@@ -104,13 +105,13 @@ PewterCity_Gym_Text_YoureChampMaterial::
     .string "You're POKéMON champ material!$"
 
 PewterCity_Gym_Text_GymStatue::
-    .string "KOURION POKéMON GYM\n"
+    .string "POLIS POKéMON GYM\n"
     .string "LEADER: PETROS\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}$"
 
 PewterCity_Gym_Text_GymStatuePlayerWon::
-    .string "KOURION POKéMON GYM\n"
+    .string "POLIS POKéMON GYM\n"
     .string "LEADER: PETROS\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"

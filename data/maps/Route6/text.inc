@@ -30,7 +30,7 @@ Route6_Text_KeigoDefeat::
 
 Route6_Text_KeigoPostBattle::
     .string "I like bugs, so I'm going back to\n"
-    .string "MACHAIRAS WOODS.$"
+    .string "PAFOS FOREST.$"
 
 Route6_Text_JeffIntro::
     .string "Huh?\n"

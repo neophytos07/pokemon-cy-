@@ -1,5 +1,5 @@
 CeladonCity_Text_GotMyKoffingInCinnabar::
-    .string "I got my KOFFING in KARPASIA.\p"
+    .string "I got my KOFFING in KOURION.\p"
     .string "It's usually nice, but it breathes\n"
     .string "poison when it's angry.$"
 
@@ -8,7 +8,7 @@ CeladonCity_Text_GymIsGreatFullOfWomen::
     .string "It's full of women!$"
 
 CeladonCity_Text_GameCornerIsBadForCitysImage::
-    .string "AGIA NAPA takes pride in its efforts\n"
+    .string "MORFOU takes pride in its efforts\n"
     .string "to keep the city beautiful.\p"
     .string "That's why the new GAME CORNER is\n"
     .string "bad for our city's image.$"
@@ -40,24 +40,24 @@ CeladonCity_Text_ExplainXAccuracyDireHit::
     .string "techniques.\p"
     .string "DIRE HIT jacks up the likelihood\n"
     .string "of critical hits.\p"
-    .string "Get your items at the AGIA NAPA\n"
+    .string "Get your items at the MORFOU\n"
     .string "DEPT. STORE!$"
 
 CeladonCity_Text_CitySign::
-    .string "AGIA NAPA\n"
-    .string "Sun, Sea, and Endless Summer$"
+    .string "MORFOU\n"
+    .string "City of Orange Blossoms$"
 
 CeladonCity_Text_GymSign::
-    .string "AGIA NAPA POKéMON GYM\n"
+    .string "MORFOU POKéMON GYM\n"
     .string "LEADER: DAFNI\l"
     .string "The Nature-Loving Princess!$"
 
 CeladonCity_Text_MansionSign::
-    .string "AGIA NAPA MANSION$"
+    .string "MORFOU MANSION$"
 
 CeladonCity_Text_DeptStoreSign::
     .string "Find what you need at the\n"
-    .string "AGIA NAPA DEPT. STORE!$"
+    .string "MORFOU DEPT. STORE!$"
 
 CeladonCity_Text_GuardSpecProtectsFromStatus::
     .string "TRAINER TIPS\p"
@@ -65,7 +65,7 @@ CeladonCity_Text_GuardSpecProtectsFromStatus::
     .string "from status-reduction moves during\l"
     .string "battle.\p"
     .string "Get your items at the\n"
-    .string "AGIA NAPA DEPT. STORE!$"
+    .string "MORFOU DEPT. STORE!$"
 
 CeladonCity_Text_PrizeExchangeSign::
     .string "COINS exchanged for prizes!\n"
@@ -76,11 +76,11 @@ CeladonCity_Text_GameCornerSign::
     .string "The playground for grown-ups!$"
 
 CeladonCity_Text_ScaldedTongueOnTea::
-    .string "Aaaagh, ow…\n"
-    .string "I scalded my tongue!\p"
-    .string "This nice old lady in the MANSION\n"
-    .string "gave me some TEA.\p"
-    .string "But it was boiling hot!\n"
+    .string "Aaaagh, aman…\n"
+    .string "I burned my tongue!\p"
+    .string "A nice yiayiá in the MANSION gave\n"
+    .string "me some mountain tea.\p"
+    .string "But it was kaftó, boiling hot!\n"
     .string "Gotta cool it to drink it.$"
 
 Text_SoftboiledTeach::

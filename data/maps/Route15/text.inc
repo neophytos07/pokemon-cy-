@@ -118,7 +118,7 @@ Route15_Text_YazminPostBattle::
 
 Route15_Text_RouteSign::
     .string "ROUTE 15\n"
-    .string "West to POLIS$"
+    .string "West to LARNAKA$"
 
 Route15_Text_MyaIntro::
     .string "MYA: You're perfect.\n"

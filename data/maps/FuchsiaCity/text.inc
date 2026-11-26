@@ -1,10 +1,11 @@
 FuchsiaCity_Text_DidYouTrySafariGame::
-    .string "Did you try the SAFARI GAME?\p"
-    .string "There are some rare POKéMON that\n"
-    .string "can only be caught there.$"
+    .string "Did you try the SAFARI GAME at\n"
+    .string "the SALT LAKE?\p"
+    .string "In winter the flamingos come,\n"
+    .string "and rare POKéMON hide in the reeds.$"
 
 FuchsiaCity_Text_SafariZoneZooInFront::
-    .string "The AKAMAS PARK has a zoo in front\n"
+    .string "The SALT LAKE has a zoo in front\n"
     .string "of the entrance.\p"
     .string "Out back is the SAFARI GAME for\n"
     .string "catching POKéMON.$"
@@ -20,29 +21,29 @@ FuchsiaCity_Text_ItemBallInThere::
     .string "…Huh? That's a POKéMON?$"
 
 FuchsiaCity_Text_CitySign::
-    .string "POLIS\n"
-    .string "Gateway to the Wild AKAMAS$"
+    .string "LARNAKA\n"
+    .string "Where Flamingos Winter$"
 
 FuchsiaCity_Text_SafariZoneSign::
     .string "POKéMON PARADISE\n"
-    .string "AKAMAS PARK$"
+    .string "SALT LAKE$"
 
 FuchsiaCity_Text_SafariGameSign::
     .string "SAFARI GAME\n"
     .string "POKéMON-U-CATCH!$"
 
 FuchsiaCity_Text_WardensHomeSign::
-    .string "AKAMAS PARK\n"
+    .string "SALT LAKE\n"
     .string "WARDEN'S HOME$"
 
 FuchsiaCity_Text_SafariZoneOfficeSign::
     .string "POKéMON PARADISE!\n"
-    .string "Welcome to the AKAMAS PARK!\l"
-    .string "AKAMAS PARK OFFICE$"
+    .string "Welcome to the SALT LAKE!\l"
+    .string "SALT LAKE OFFICE$"
 
 FuchsiaCity_Text_GymSign::
-    .string "POLIS POKéMON GYM\n"
-    .string "LEADER: AKAMAS\l"
+    .string "LARNAKA POKéMON GYM\n"
+    .string "LEADER: FIDIAS\l"
     .string "The Poisonous Ninja Master$"
 
 FuchsiaCity_Text_ChanseySign::

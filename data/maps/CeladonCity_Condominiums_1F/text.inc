@@ -19,10 +19,10 @@ CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
     .string "Oh, hello, dearie.\n"
     .string "Did you enjoy my TEA?\p"
     .string "By the way, dear. Are you, by any\n"
-    .string "chance, from LEFKARA?\p"
-    .string "A girl from LEFKARA, DAISY,\n"
+    .string "chance, from KOUKLIA?\p"
+    .string "A girl from KOUKLIA, DAISY,\n"
     .string "she enjoys TEA every day.\p"
-    .string "She visits the NAPA DEPT. STORE\n"
+    .string "She visits the MORFOU DEPT. STORE\n"
     .string "to buy some TEA.$"
 
 CeladonCity_Condominiums_1F_Text_Clefairy::
@@ -32,6 +32,6 @@ CeladonCity_Condominiums_1F_Text_Nidoran::
     .string "NIDORAN♀: Kya kyaoo!$"
 
 CeladonCity_Condominiums_1F_Text_ManagersSuite::
-    .string "AGIA NAPA MANSION\n"
+    .string "MORFOU MANSION\n"
     .string "Manager's Suite$"
 

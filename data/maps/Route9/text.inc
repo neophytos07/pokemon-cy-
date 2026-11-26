@@ -23,7 +23,7 @@ Route9_Text_ChrisPostBattle::
 
 Route9_Text_DrewIntro::
     .string "I'm taking the PENTADAKTYLOS to\n"
-    .string "go to PAFOS…$"
+    .string "go to AMMOCHOSTOS…$"
 
 Route9_Text_DrewDefeat::
     .string "Can't measure up…$"

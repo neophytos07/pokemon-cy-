@@ -266,7 +266,7 @@
     },
     {
       "id": "MAPSEC_PALLET_TOWN",
-      "name": "LEFKARA",
+      "name": "KOUKLIA",
       "x": 4,
       "y": 11,
       "width": 1,
@@ -274,7 +274,7 @@
     },
     {
       "id": "MAPSEC_VIRIDIAN_CITY",
-      "name": "LARNAKA",
+      "name": "PAFOS",
       "x": 4,
       "y": 8,
       "width": 1,
@@ -282,7 +282,7 @@
     },
     {
       "id": "MAPSEC_PEWTER_CITY",
-      "name": "KOURION",
+      "name": "POLIS",
       "x": 4,
       "y": 4,
       "width": 1,
@@ -298,7 +298,7 @@
     },
     {
       "id": "MAPSEC_LAVENDER_TOWN",
-      "name": "PAFOS",
+      "name": "AMMOCHOSTOS",
       "x": 18,
       "y": 6,
       "width": 1,
@@ -314,7 +314,7 @@
     },
     {
       "id": "MAPSEC_CELADON_CITY",
-      "name": "AGIA NAPA",
+      "name": "MORFOU",
       "x": 11,
       "y": 6,
       "width": 1,
@@ -322,7 +322,7 @@
     },
     {
       "id": "MAPSEC_FUCHSIA_CITY",
-      "name": "POLIS",
+      "name": "LARNAKA",
       "x": 12,
       "y": 12,
       "width": 1,
@@ -330,7 +330,7 @@
     },
     {
       "id": "MAPSEC_CINNABAR_ISLAND",
-      "name": "KARPASIA",
+      "name": "KOURION",
       "x": 4,
       "y": 14,
       "width": 1,
@@ -572,7 +572,7 @@
     },
     {
       "id": "MAPSEC_VIRIDIAN_FOREST",
-      "name": "MACHAIRAS WOODS",
+      "name": "PAFOS FOREST",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -645,7 +645,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_MANSION",
-      "name": "KANTARA CASTLE",
+      "name": "ROMAN VILLA",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -653,7 +653,7 @@
     },
     {
       "id": "MAPSEC_KANTO_SAFARI_ZONE",
-      "name": "AKAMAS PARK",
+      "name": "SALT LAKE",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -677,7 +677,7 @@
     },
     {
       "id": "MAPSEC_SEAFOAM_ISLANDS",
-      "name": "GRECO SEA CAVES",
+      "name": "AKROTIRI CAVES",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -685,7 +685,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_TOWER",
-      "name": "TOMBS OF KINGS",
+      "name": "SALAMIS TOMBS",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -693,7 +693,7 @@
     },
     {
       "id": "MAPSEC_CERULEAN_CAVE",
-      "name": "AVAKAS GORGE",
+      "name": "AGIOS ILARION",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -1134,7 +1134,7 @@
     },
     {
       "id": "MAPSEC_SPECIAL_AREA",
-      "name": "AGIA NAPA DEPT.",
+      "name": "MORFOU DEPT.",
       "x": 0,
       "y": 0,
       "width": 0,

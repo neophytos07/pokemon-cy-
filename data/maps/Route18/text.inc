@@ -32,7 +32,7 @@ Route18_Text_JacobPostBattle::
 
 Route18_Text_RouteSign::
     .string "ROUTE 18\n"
-    .string "AGIA NAPA - POLIS$"
+    .string "MORFOU - LARNAKA$"
 
 Route18_Text_CyclingRoadSign::
     .string "CYCLING ROAD\n"

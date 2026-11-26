@@ -1,7 +1,7 @@
 CinnabarIsland_Gym_Text_BlaineIntro::
     .string "Hah! Kopiáste! I am HAMBIS!\p"
-    .string "I've grilled souvla over the coals\n"
-    .string "of KARPASIA for fifty years!\p"
+    .string "I've grilled souvla below the\n"
+    .string "cliffs of KOURION for fifty years!\p"
     .string "My FIRE POKéMON burn hotter than\n"
     .string "an August afternoon in LEFKOSIA!\p"
     .string "Come, share the heat!\n"
@@ -137,13 +137,13 @@ CinnabarIsland_Gym_Text_GymGuyPostVictory::
     .string "You beat that firebrand!$"
 
 CinnabarIsland_Gym_Text_GymStatue::
-    .string "KARPASIA POKéMON GYM\n"
+    .string "KOURION POKéMON GYM\n"
     .string "LEADER: HAMBIS\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}$"
 
 CinnabarIsland_Gym_Text_GymStatuePlayerWon::
-    .string "KARPASIA POKéMON GYM\n"
+    .string "KOURION POKéMON GYM\n"
     .string "LEADER: HAMBIS\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"

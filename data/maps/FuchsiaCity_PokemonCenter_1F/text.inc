@@ -6,13 +6,13 @@ FuchsiaCity_PokemonCenter_1F_Text_CantBecomeGoodTrainerWithOneMon::
 
 FuchsiaCity_PokemonCenter_1F_Text_PokemonLeagueWestOfViridian::
     .string "There's a narrow trail west of\n"
-    .string "LARNAKA.\p"
+    .string "PAFOS.\p"
     .string "It goes to the POKéMON LEAGUE HQ.\n"
     .string "The HQ governs all TRAINERS.$"
 
 FuchsiaCity_PokemonCenter_1F_Text_VisitSafariZoneForPokedex::
     .string "If you're working on a POKéDEX,\n"
-    .string "visit the AKAMAS PARK.\p"
+    .string "visit the SALT LAKE.\p"
     .string "All sorts of rare POKéMON breed\n"
     .string "there.$"
 

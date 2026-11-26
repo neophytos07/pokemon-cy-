@@ -11,19 +11,19 @@ LavenderTown_Text_JustImaginingWhiteHand::
     .string "I'm just imagining it.$"
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
-    .string "This town is known as the grave\n"
-    .string "site of POKéMON.\p"
+    .string "This town watches over the\n"
+    .string "ancient kings of SALAMIS.\p"
     .string "Memorial services are held in\n"
-    .string "TOMBS OF KINGS.$"
+    .string "SALAMIS TOMBS.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-    .string "Ghosts appeared in TOMBS OF KINGS.\p"
+    .string "Ghosts appeared in SALAMIS TOMBS.\p"
     .string "I think they're the spirits of\n"
     .string "POKéMON that the ROCKETS killed.$"
 
 LavenderTown_Text_TownSign::
-    .string "PAFOS\n"
-    .string "Where Aphrodite Rose from the Sea$"
+    .string "AMMOCHOSTOS\n"
+    .string "Guardian of Ancient SALAMIS$"
 
 LavenderTown_Text_SilphScopeNotice::
     .string "New SILPH SCOPE!\n"
@@ -31,10 +31,10 @@ LavenderTown_Text_SilphScopeNotice::
     .string "SILPH CO.$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
-    .string "PAFOS VOLUNTEER\n"
+    .string "AMMOCHOSTOS VOLUNTEER\n"
     .string "POKéMON HOUSE$"
 
 LavenderTown_Text_PokemonTowerSign::
-    .string "TOMBS OF KINGS\n"
+    .string "SALAMIS TOMBS\n"
     .string "Becalm the Spirits of POKéMON$"
 

@@ -4,8 +4,8 @@ VermilionCity_Text_GrimerMultipliesInSludge::
     .string "toxic sludge.$"
 
 VermilionCity_Text_DidYouSeeSSAnneInHarbor::
-    .string "Did you see the S.S. KYPRIS moored\n"
-    .string "in the harbor?$"
+    .string "Ela, did you see the S.S. KYPRIS\n"
+    .string "in the harbor? Big like a village!$"
 
 VermilionCity_Text_SSAnneHasDepartedForYear::
     .string "So, the S.S. KYPRIS has departed?\p"
@@ -38,7 +38,7 @@ VermilionCity_Text_SnorlaxBlockingRoute12::
     .string "ROUTE 12 may be blocked off by a\n"
     .string "sleeping POKéMON.\p"
     .string "Detour through PENTADAKTYLOS to\n"
-    .string "PAFOS.\p"
+    .string "AMMOCHOSTOS.\p"
     .string "LEMESOS POLICE$"
 
 VermilionCity_Text_PokemonFanClubSign::

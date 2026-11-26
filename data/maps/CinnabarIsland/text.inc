@@ -2,26 +2,26 @@ CinnabarIsland_Text_DoorIsLocked::
     .string "The door is locked…$"
 
 CinnabarIsland_Text_BlaineLivedHereSinceBeforeLab::
-    .string "KARPASIA GYM's HAMBIS is quite the\n"
-    .string "odd fellow.\p"
-    .string "He's lived on the island since way\n"
-    .string "before the LAB was built.$"
+    .string "KOURION GYM's HAMBIS? En tzai\n"
+    .string "pellós, that one. A bit crazy!\p"
+    .string "He's lived here since way before\n"
+    .string "the LAB was built.$"
 
 CinnabarIsland_Text_ScientistsExperimentInMansion::
     .string "Scientists conduct experiments \n"
     .string "in the burned-out building.\p"
     .string "You know, the one they call the\n"
-    .string "KANTARA CASTLE.$"
+    .string "ROMAN VILLA.$"
 
 CinnabarIsland_Text_IslandSign::
-    .string "KARPASIA\n"
-    .string "Golden Sands and Wild Donkeys$"
+    .string "KOURION\n"
+    .string "Theater on the Cliffs$"
 
 CinnabarIsland_Text_PokemonLab::
     .string "POKéMON LAB$"
 
 CinnabarIsland_Text_GymSign::
-    .string "KARPASIA POKéMON GYM\n"
+    .string "KOURION POKéMON GYM\n"
     .string "LEADER: HAMBIS\l"
     .string "The Hotheaded Quiz Master!$"
 
@@ -60,7 +60,7 @@ CinnabarIsland_Text_MyPalsBoatArrived::
     .string "Looks like my pal's boat arrived,\n"
     .string "too.\p"
     .string "He sent it specially here to\n"
-    .string "KARPASIA to pick me up.$"
+    .string "KOURION to pick me up.$"
 
 CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
     .string "Hey, wasn't that a long cruise?\p"

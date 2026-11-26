@@ -6,7 +6,7 @@ Route3_Text_TunnelFromCeruleanTiring::
 
 Route3_Text_ColtonIntro::
     .string "Hey!\n"
-    .string "I saw you in MACHAIRAS WOODS!$"
+    .string "I saw you in PAFOS FOREST!$"
 
 Route3_Text_ColtonDefeat::
     .string "You beat me again!$"

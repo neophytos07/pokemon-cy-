@@ -1,5 +1,5 @@
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
-    .string "I came to visit the KARPASIA GYM,\n"
+    .string "I came to visit the KOURION GYM,\n"
     .string "but the door is locked tight.\p"
     .string "There should be a key for it\n"
     .string "somewhere.\p"

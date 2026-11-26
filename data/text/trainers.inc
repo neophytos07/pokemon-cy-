@@ -15,7 +15,7 @@ VSSeeker_Text_TrainersNotReady::
 
 Route3_Text_ColtonRematchIntro::
 	.string "Hey!\n"
-	.string "I saw you in MACHAIRAS WOODS!$"
+	.string "I saw you in PAFOS FOREST!$"
 
 Route3_Text_BenRematchIntro::
 	.string "Hi! I like shorts!\n"
@@ -138,7 +138,7 @@ Route9_Text_ChrisRematchIntro::
 
 Route9_Text_DrewRematchIntro::
 	.string "I'm taking PENTADAKTYLOS to go to\n"
-	.string "PAFOS…\p"
+	.string "AMMOCHOSTOS…\p"
 	.string "But I keep getting stopped by\n"
 	.string "everyone along the way…$"
 
@@ -591,11 +591,11 @@ Route20_Text_NoraRematchIntro::
 	.string "And, they've grown bigger!$"
 
 Route20_Text_MissyRematchIntro::
-	.string "I swam here from KARPASIA.\n"
+	.string "I swam here from KOURION.\n"
 	.string "It wasn't easy, like I said.$"
 
 Route20_Text_MelissaRematchIntro::
-	.string "KARPASIA, in the west, has a LAB\n"
+	.string "KOURION, in the west, has a LAB\n"
 	.string "for POKéMON.\p"
 	.string "My daddy works there.$"
 

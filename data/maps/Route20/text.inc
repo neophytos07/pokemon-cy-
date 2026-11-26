@@ -84,7 +84,7 @@ Route20_Text_NoraPostBattle::
     .string "CLOYSTER?$"
 
 Route20_Text_MissyIntro::
-    .string "I swam here from KARPASIA.\n"
+    .string "I swam here from KOURION.\n"
     .string "It wasn't easy, I tell you.$"
 
 Route20_Text_MissyDefeat::
@@ -92,12 +92,12 @@ Route20_Text_MissyDefeat::
 
 Route20_Text_MissyPostBattle::
     .string "POKéMON have taken over an\n"
-    .string "abandoned mansion on KARPASIA.\p"
-    .string "They call it the KANTARA CASTLE\n"
+    .string "abandoned mansion on KOURION.\p"
+    .string "They call it the ROMAN VILLA\n"
     .string "now.$"
 
 Route20_Text_MelissaIntro::
-    .string "KARPASIA, in the west, has a LAB\n"
+    .string "KOURION, in the west, has a LAB\n"
     .string "for POKéMON.\p"
     .string "My daddy works there.$"
 
@@ -106,12 +106,12 @@ Route20_Text_MelissaDefeat::
     .string "You're supposed to wait!$"
 
 Route20_Text_MelissaPostBattle::
-    .string "KARPASIA is a volcanic island.\p"
+    .string "KOURION is a volcanic island.\p"
     .string "I heard it rose out of the sea\n"
     .string "when a volcano erupted.$"
 
 Route20_Text_SeafoamIslands::
-    .string "GRECO SEA CAVES$"
+    .string "AKROTIRI CAVES$"
 
 Route20_Text_MistyTrainsHere::
     .string "Strong TRAINERS and WATER POKéMON\n"

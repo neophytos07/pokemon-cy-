@@ -1,6 +1,6 @@
 ViridianCity_Mart_Text_YouCameFromPallet::
     .string "Hey!\n"
-    .string "You came from LEFKARA?$"
+    .string "You came from KOUKLIA?$"
 
 ViridianCity_Mart_Text_TakeThisToProfOak::
     .string "You know PROF. ELIA, right?\p"

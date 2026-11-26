@@ -1,7 +1,7 @@
 SafariZone_West_Text_KogaPatrolsSafariEverySoOften::
-    .string "The AKAMAS PARK's huge, wouldn't\n"
+    .string "The SALT LAKE's huge, wouldn't\n"
     .string "you say?\p"
-    .string "POLIS's GYM LEADER, AKAMAS, \n"
+    .string "LARNAKA's GYM LEADER, FIDIAS, \n"
     .string "patrols the grounds every so often.\p"
     .string "Thanks to him, we can play here\n"
     .string "knowing that we're safe.$"

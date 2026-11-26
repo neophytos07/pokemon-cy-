@@ -88,5 +88,5 @@ MtMoon_1F_Text_ZubatIsABloodsucker::
 MtMoon_1F_Text_BrockHelpsExcavateFossils::
     .string "Hi, I'm excavating for fossils here\n"
     .string "under COPPER MINE.\p"
-    .string "Sometimes, PETROS of KOURION GYM\n"
+    .string "Sometimes, PETROS of POLIS GYM\n"
     .string "lends me a hand.$"

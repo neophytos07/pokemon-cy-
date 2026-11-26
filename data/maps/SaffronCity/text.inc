@@ -31,14 +31,14 @@ SaffronCity_Text_YouBeatTeamRocket::
     .string "That's amazing!$"
 
 SaffronCity_Text_SafeToGoOutAgain::
-    .string "Yeah! TEAM ROCKET is gone!\n"
+    .string "Ela! TEAM ROCKET is gone!\n"
     .string "It's safe to go out again!$"
 
 SaffronCity_Text_PeopleComingBackToSaffron::
-    .string "People fled from here in droves\n"
-    .string "when those ROCKETS came.\p"
-    .string "They should be flocking back to\n"
-    .string "LEFKOSIA now.$"
+    .string "People fled from here when those\n"
+    .string "ROCKETS came.\p"
+    .string "Now oúllos o kósmos is coming back\n"
+    .string "to LEFKOSIA. The kafenía are full!$"
 
 SaffronCity_Text_FlewHereOnPidgeot::
     .string "I flew here on my PIDGEOT when\n"

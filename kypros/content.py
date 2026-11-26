@@ -32,14 +32,15 @@ Adventure awaits! So áde, let's go!""")
 
 # ---------------- Town signs ----------------
 signs = {
- ("PalletTown", "PalletTown_Text_TownSign"): "LEFKARA\\n\nVillage of Lace and Silver",
- ("ViridianCity", "ViridianCity_Text_CitySign"): "LARNAKA\\n\nCity of the Salt Lake",
+ ("PalletTown", "PalletTown_Text_TownSign"): "KOUKLIA\\n\nWhere Aphrodite's Temple Stands",
+ ("ViridianCity", "ViridianCity_Text_CitySign"): "PAFOS\\n\nCity of Mosaics and Kings",
+ ("PewterCity", "PewterCity_Text_CitySign"): "POLIS\\n\nGateway to the Wild AKAMAS",
  ("CeruleanCity", "CeruleanCity_Text_CitySign"): "KERYNEIA\\n\nA Harbor Watched by a Castle",
- ("LavenderTown", "LavenderTown_Text_TownSign"): "PAFOS\\n\nWhere Aphrodite Rose from the Sea",
+ ("LavenderTown", "LavenderTown_Text_TownSign"): "AMMOCHOSTOS\\n\nGuardian of Ancient SALAMIS",
  ("VermilionCity", "VermilionCity_Text_CitySign"): "LEMESOS\\n\nPort of Wine and Carnival",
- ("CeladonCity", "CeladonCity_Text_CitySign"): "AGIA NAPA\\n\nSun, Sea, and Endless Summer",
- ("FuchsiaCity", "FuchsiaCity_Text_CitySign"): "POLIS\\n\nGateway to the Wild AKAMAS",
- ("CinnabarIsland", "CinnabarIsland_Text_IslandSign"): "KARPASIA\\n\nGolden Sands and Wild Donkeys",
+ ("CeladonCity", "CeladonCity_Text_CitySign"): "MORFOU\\n\nCity of Orange Blossoms",
+ ("FuchsiaCity", "FuchsiaCity_Text_CitySign"): "LARNAKA\\n\nWhere Flamingos Winter",
+ ("CinnabarIsland", "CinnabarIsland_Text_IslandSign"): "KOURION\\n\nTheater on the Cliffs",
  ("SaffronCity", "SaffronCity_Text_CitySign"): "LEFKOSIA\\n\nThe Walled Heart of KYPROS",
 }
 for (m, label), body in signs.items(): put(f"data/maps/{m}/text.inc", label, body)
@@ -68,14 +69,15 @@ Call your mother sometimes, eh?""")
 
 # ---------------- GYM LEADERS ----------------
 put("data/maps/PewterCity_Gym/text.inc", "PewterCity_Gym_Text_BrockIntro", r"""Kaliméra. I'm PETROS,\n
-LEADER of the KOURION GYM.\p
-The theater and mosaics of these\n
-ruins have stood for millennia.\p
-Earthquakes, wars, empires…\n
-And still the stones endure.\p
+LEADER of the POLIS GYM.\p
+Beyond this town lie the sea cliffs\n
+and gorges of the AKAMAS.\p
+Waves have beaten those rocks for\n
+a million years…\p
+And still the stone endures.\n
 My ROCK POKéMON are the same.\p
 Let's see if you can crack stone\n
-that has outlasted empires!""" + GYM)
+that the sea itself couldn't!""" + GYM)
 put("data/maps/CeruleanCity_Gym/text.inc", "CeruleanCity_Gym_Text_MistyIntro", r"""Hi! I'm MARINA!\p
 I grew up diving off the old\n
 harbor walls of KERYNEIA.\p
@@ -83,7 +85,7 @@ An ancient merchant ship sank off\n
 this coast over 2,000 years ago.\p
 Want to see how you'll sink?\n
 Then take on my WATER POKéMON!""" + GYM)
-put("data/maps/VermilionCity_Gym/text.inc", "VermilionCity_Gym_Text_LtSurgeIntro", r"""Hey, kid! The name's LAMBROS!\p
+put("data/maps/VermilionCity_Gym/text.inc", "VermilionCity_Gym_Text_LtSurgeIntro", r"""Ela re! The name's LAMBROS!\p
 It means “shining,” like the\n
 lightning over LEMESOS bay!\p
 This port runs on sunshine and\n
@@ -94,22 +96,19 @@ I'll do the same to you!""" + GYM)
 put("data/maps/CeladonCity_Gym/text.inc", "CeladonCity_Gym_Text_ErikaIntro", r"""Kalós írtes. I am DAFNI.\p
 My name means laurel, the leaf\n
 the ancients wove into crowns.\p
-Everyone comes to AGIA NAPA for\n
-the beaches and the nightlife…\p
-But I prefer the sea lilies that\n
-bloom quietly in the dunes.\p
+MORFOU is famous for its orange\n
+groves. In spring, the whole town\l
+smells of blossom.\p
 My GRASS POKéMON are just as\n
-tough as they are pretty.\p
+tough as they are fragrant.\p
 I will not lose easily!""" + GYM)
 put("data/maps/FuchsiaCity_Gym/text.inc", "FuchsiaCity_Gym_Text_KogaIntro", r"""Fwahahaha!\p
-I am AKAMAS, named for the hero\n
-who sailed here after TROY fell.\p
-The wild peninsula beyond POLIS\n
-bears our name too.\p
-In its thorny brush, my POISON\n
-POKéMON lie in wait…\p
-Can you endure the sting of\n
-the AKAMAS? Hoo hah!""" + GYM)
+I am FIDIAS! “Fídi” means snake,\n
+and snakes are my specialty!\p
+Around the SALT LAKE, my POISON\n
+POKéMON wait among the reeds.\p
+Can you endure their sting?\n
+Hoo hah!""" + GYM)
 put("data/maps/SaffronCity_Gym/text.inc", "SaffronCity_Gym_Text_SabrinaIntro", r"""I am ZENOVIA.\p
 I follow ZENO of KITION, the\n
 island's great STOIC philosopher.\p
@@ -120,8 +119,8 @@ PSYCHIC powers awakened.\p
 I foresaw your arrival.\n
 I also foresee your defeat.""" + GYM)
 put("data/maps/CinnabarIsland_Gym/text.inc", "CinnabarIsland_Gym_Text_BlaineIntro", r"""Hah! Kopiáste! I am HAMBIS!\p
-I've grilled souvla over the coals\n
-of KARPASIA for fifty years!\p
+I've grilled souvla below the\n
+cliffs of KOURION for fifty years!\p
 My FIRE POKéMON burn hotter than\n
 an August afternoon in LEFKOSIA!\p
 Come, share the heat!\n
@@ -164,6 +163,57 @@ So must his POKéMON.\p
 My DRAGONS will put you to the\n
 test, {PLAYER}!""" + GYM)
 
+# ---------------- Townsfolk speaking Cypriot ----------------
+def npc(m, l, body): put(f"data/maps/{m}/text.inc", f"{m}_Text_{l}", body)
+npc("PalletTown", "RaisingMonsToo", r"""Ela! I'm raising POKéMON too.\p
+When they get strong, they'll\n
+protect me. Étsi en!""")
+npc("PalletTown", "CanStoreItemsAndMonsInPC", r"""Aman, technology! Pellára!\p
+You can store items and POKéMON\n
+as data in a PC now!""")
+npc("ViridianCity", "GrandpaHasntHadCoffeeYet", r"""Pappoú! Don't be so grumpy!\p
+I'm so sorry. He hasn't had his\n
+kafés yet. Then he's an angel.""")
+npc("ViridianCity", "CanCarryMonsAnywhere", r"""Inda pou kámneis? Those POKé BALLS\n
+at your waist! You have POKéMON!\p
+It's great that you can carry\n
+POKéMON anytime, anywhere.""")
+npc("PewterCity", "BrockOnlySeriousTrainerHere", r"""There aren't many serious POKéMON\n
+TRAINERS here.\p
+Most just sit at the kafenío\n
+playing távli all day.\p
+But POLIS GYM's PETROS isn't like\n
+that, not one bit.""")
+npc("CeruleanCity", "TrainerLifeIsToughIsntIt", r"""You're a TRAINER too, re?\p
+Collecting, battling…\n
+Tough life, eh, koumbáre?""")
+npc("VermilionCity", "DidYouSeeSSAnneInHarbor", r"""Ela, did you see the S.S. KYPRIS\n
+in the harbor? Big like a village!""")
+npc("CeladonCity", "ScaldedTongueOnTea", r"""Aaaagh, aman…\n
+I burned my tongue!\p
+A nice yiayiá in the MANSION gave\n
+me some mountain tea.\p
+But it was kaftó, boiling hot!\n
+Gotta cool it to drink it.""")
+npc("SaffronCity", "SafeToGoOutAgain", r"""Ela! TEAM ROCKET is gone!\n
+It's safe to go out again!""")
+npc("SaffronCity", "PeopleComingBackToSaffron", r"""People fled from here when those\n
+ROCKETS came.\p
+Now oúllos o kósmos is coming back\n
+to LEFKOSIA. The kafenía are full!""")
+npc("LavenderTown", "TownKnownAsMonGraveSite", r"""This town watches over the\n
+ancient kings of SALAMIS.\p
+Memorial services are held in\n
+SALAMIS TOMBS.""")
+npc("FuchsiaCity", "DidYouTrySafariGame", r"""Did you try the SAFARI GAME at\n
+the SALT LAKE?\p
+In winter the flamingos come,\n
+and rare POKéMON hide in the reeds.""")
+npc("CinnabarIsland", "BlaineLivedHereSinceBeforeLab", r"""KOURION GYM's HAMBIS? En tzai\n
+pellós, that one. A bit crazy!\p
+He's lived here since way before\n
+the LAB was built.""")
+
 def render(body):
     out = []
     for raw in body.split("\n"):
@@ -183,9 +233,9 @@ def apply():
 
 # ---------------- Name presets (src/oak_speech.c) ----------------
 MALE = ["ANDREAS", "NICOS", "GIORGOS", "MARIOS", "STELIOS", "SAVVAS", "PAMBOS", "SOTIRIS",
-        "ANTONIS", "COSTAS", "LOUKAS", "TASOS", "YIANNIS", "KLEO", "LAKIS", "MEHMET"]
+        "ANTONIS", "COSTAS", "LOUKAS", "TASOS", "YIANNIS", "KLEO", "LAKIS", "FANIS"]
 FEMALE = ["ELENI", "MARIA", "ANNA", "CHRYSO", "DESPO", "ANDRIA", "STELLA", "KATIA",
-          "SOTIRIA", "ELLI", "AYSE", "ANTRI", "XENIA", "EFI", "MYRTO", "RODOULA"]
+          "SOTIRIA", "ELLI", "ANTHI", "ANTRI", "XENIA", "EFI", "MYRTO", "RODOULA"]
 RIVAL = ["PANIKOS", "STAVROS", "MIKIS", "KOULIS"]
 def presets():
     p = ROOT / "src/oak_speech.c"; s = p.read_text(encoding="utf-8")

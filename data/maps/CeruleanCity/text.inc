@@ -76,9 +76,9 @@ CeruleanCity_Text_MakeRoomForThisCantRun::
     .string "I can't run until I give it to you!$"
 
 CeruleanCity_Text_TrainerLifeIsToughIsntIt::
-    .string "You're a TRAINER, too?\p"
+    .string "You're a TRAINER too, re?\p"
     .string "Collecting, battling…\n"
-    .string "It's a tough life, isn't it?$"
+    .string "Tough life, eh, koumbáre?$"
 
 CeruleanCity_Text_YouCanCutDownSmallTrees::
     .string "Did you know that you can CUT down\n"
@@ -148,7 +148,7 @@ CeruleanCity_Text_WantBrightRedBicycle::
     .string "get dirty.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-    .string "This is AVAKAS GORGE.\p"
+    .string "This is AGIOS ILARION.\p"
     .string "Horribly strong POKéMON live inside\n"
     .string "there.\p"
     .string "It takes a very special TRAINER to\n"

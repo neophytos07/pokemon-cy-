@@ -100,6 +100,6 @@ ViridianForest_Text_WeakenMonsBeforeCapture::
     .string "When healthy, they may escape!$"
 
 ViridianForest_Text_LeavingViridianForest::
-    .string "LEAVING MACHAIRAS WOODS\n"
-    .string "KOURION AHEAD$"
+    .string "LEAVING PAFOS FOREST\n"
+    .string "POLIS AHEAD$"
 

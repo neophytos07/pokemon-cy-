@@ -1,5 +1,5 @@
 VermilionCity_Gym_Text_LtSurgeIntro::
-    .string "Hey, kid! The name's LAMBROS!\p"
+    .string "Ela re! The name's LAMBROS!\p"
     .string "It means “shining,” like the\n"
     .string "lightning over LEMESOS bay!\p"
     .string "This port runs on sunshine and\n"

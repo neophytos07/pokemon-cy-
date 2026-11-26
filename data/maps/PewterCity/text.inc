@@ -29,9 +29,9 @@ PewterCity_Text_ClefairyCameFromMoon::
 PewterCity_Text_BrockOnlySeriousTrainerHere::
     .string "There aren't many serious POKéMON\n"
     .string "TRAINERS here.\p"
-    .string "They're all like BUG CATCHERS,\n"
-    .string "you know, just hobbyists.\p"
-    .string "But KOURION GYM's PETROS isn't like\n"
+    .string "Most just sit at the kafenío\n"
+    .string "playing távli all day.\p"
+    .string "But POLIS GYM's PETROS isn't like\n"
     .string "that, not one bit.$"
 
 PewterCity_Text_DidYouCheckOutMuseum::
@@ -80,20 +80,20 @@ PewterCity_Text_CallPoliceIfInfoOnThieves::
     .string "NOTICE!\p"
     .string "Thieves have been stealing POKéMON\n"
     .string "fossils from COPPER MINE.\p"
-    .string "Please call the KOURION POLICE if\n"
+    .string "Please call the POLIS POLICE if\n"
     .string "you have any information.$"
 
 PewterCity_Text_MuseumOfScience::
-    .string "KOURION MUSEUM OF SCIENCE$"
+    .string "POLIS MUSEUM OF SCIENCE$"
 
 PewterCity_Text_GymSign::
-    .string "KOURION POKéMON GYM\n"
+    .string "POLIS POKéMON GYM\n"
     .string "LEADER: PETROS\l"
     .string "The Rock-Solid POKéMON TRAINER!$"
 
 PewterCity_Text_CitySign::
-    .string "KOURION\n"
-    .string "A Stone Gray City$"
+    .string "POLIS\n"
+    .string "Gateway to the Wild AKAMAS$"
 
 @ The below 3 JP texts are unused. Possibly a cut NPC meant to give the player the Berry Pouch
 PewterCity_Text_DefeatedBrockYouCanHaveTreasure::

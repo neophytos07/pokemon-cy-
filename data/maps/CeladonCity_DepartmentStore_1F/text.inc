@@ -1,6 +1,6 @@
 CeladonCity_DepartmentStore_1F_Text_WelcomeToDeptStore::
     .string "Hello!\n"
-    .string "Welcome to AGIA NAPA DEPT. STORE.\p"
+    .string "Welcome to MORFOU DEPT. STORE.\p"
     .string "The board on the right describes\n"
     .string "the store layout.$"
 

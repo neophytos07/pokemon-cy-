@@ -7,48 +7,47 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 F = ROOT / "src/data/wild_encounters.json"
 L, W, FI = "land_mons", "water_mons", "fishing_mons"
 RULES = [
-  # LEFKARA hills: sentret scurries among the stone terraces
+  # KOUKLIA -> PAFOS farmland (Route 1): sentret among the carob terraces
   ("MAP_ROUTE1", L, "RATTATA", "SENTRET", "rare"),
-  # LARNAKA SALT LAKE (Route 22): seabirds & waders instead of Mankey
-  ("MAP_ROUTE22", L, "MANKEY", "DODUO", "all"),
+  # PAFOS coast toward Troodos (Route 22): seabirds
   ("MAP_ROUTE22", L, "SPEAROW", "WINGULL", "rare"),
-  # MACHAIRAS WOODS: pine forest
+  # PAFOS FOREST: pine forest
   ("MAP_VIRIDIAN_FOREST", L, "METAPOD", "PINECO", "rare"),
   ("MAP_VIRIDIAN_FOREST", L, "KAKUNA", "HOOTHOOT", "rare"),
-  # COPPER MINE: Cyprus gave copper its name (Kypros -> cuprum)
+  # COPPER MINE (Skouriotissa): Kypros -> cuprum
   ("MAP_MT_MOON_1F", L, "PARAS", "ARON", "all"),
   ("MAP_MT_MOON_B2F", L, "PARAS", "ARON", "all"),
   ("MAP_MT_MOON_B2F", L, "CLEFAIRY", "NOSEPASS", "rare"),
-  # Akrotiri / St. Nicholas of the Cats: cats vs. snakes
+  # Akrotiri, next to LEMESOS: St. Nicholas of the Cats -- cats vs snakes
   ("MAP_ROUTE11", L, "DROWZEE", "ZANGOOSE", "rare"),
   ("MAP_ROUTE11", L, "EKANS", "SEVIPER", "rare"),
   ("MAP_ROUTE6", L, "ODDISH", "MEOWTH", "rare"),
-  # Coastal fishing: Mediterranean reef life
+  # Mediterranean reef life
   ("MAP_ROUTE11", FI, "PSYDUCK", "CORSOLA", "all"),
-  ("MAP_ROUTE10", FI, "PSYDUCK", "CORSOLA", "all"),
+  ("MAP_ROUTE12", FI, "PSYDUCK", "CORSOLA", "all"),
   ("MAP_ROUTE19", FI, "PSYDUCK", "CHINCHOU", "all"),
-  # PAFOS coast: Aphrodite's birthplace -> the love fish
-  ("MAP_ROUTE12", FI, "PSYDUCK", "LUVDISC", "all"),
-  ("MAP_ROUTE13", FI, "PSYDUCK", "LUVDISC", "all"),
-  # PENTADAKTYLOS foothills: wild sheep
+  # Petra tou Romiou, Aphrodite's birthplace (sea off KOUKLIA, Route 21): love fish & turtles
+  ("MAP_ROUTE21_NORTH", FI, "PSYDUCK", "LUVDISC", "all"),
+  ("MAP_ROUTE21_SOUTH", FI, "PSYDUCK", "LUVDISC", "all"),
+  ("MAP_ROUTE21_NORTH", W, "TENTACOOL", "SQUIRTLE", "rare"),
+  ("MAP_ROUTE21_SOUTH", W, "TENTACOOL", "SQUIRTLE", "rare"),
+  # PENTADAKTYLOS & toward the Karpas: sheep and wild donkeys
   ("MAP_ROUTE10", L, "VOLTORB", "MAREEP", "all"),
-  # OLYMPOS approach: griffon vultures circle overhead
+  ("MAP_ROUTE9", L, "SPEAROW", "PONYTA", "rare"),
+  # OLYMPOS approach: griffon vultures
   ("MAP_ROUTE23", L, "FEAROW", "SKARMORY", "rare"),
-  # TOMBS OF KINGS: new restless spirits
+  # SALAMIS TOMBS
   ("MAP_POKEMON_TOWER_3F", L, "GASTLY", "SHUPPET", "rare"),
   ("MAP_POKEMON_TOWER_4F", L, "GASTLY", "SHUPPET", "rare"),
   ("MAP_POKEMON_TOWER_5F", L, "GASTLY", "DUSKULL", "rare"),
   ("MAP_POKEMON_TOWER_6F", L, "GASTLY", "DUSKULL", "rare"),
-  # KANTARA CASTLE ruins (Karpasia): wild donkeys wander the ruins
-  ("MAP_POKEMON_MANSION_1F", L, "GRIMER", "PONYTA", "all"),
-  ("MAP_POKEMON_MANSION_2F", L, "GRIMER", "PONYTA", "all"),
-  ("MAP_POKEMON_MANSION_3F", L, "GRIMER", "PONYTA", "all"),
-  ("MAP_POKEMON_MANSION_B1F", L, "GRIMER", "RAPIDASH", "all"),
-  # AKAMAS PARK: loggerhead & green turtles nest at Lara Bay
-  ("MAP_SAFARI_ZONE_CENTER", W, "PSYDUCK", "SQUIRTLE", "rare"),
-  ("MAP_SAFARI_ZONE_EAST", W, "PSYDUCK", "SQUIRTLE", "rare"),
-  ("MAP_SAFARI_ZONE_NORTH", W, "PSYDUCK", "SQUIRTLE", "rare"),
-  ("MAP_SAFARI_ZONE_WEST", W, "PSYDUCK", "SQUIRTLE", "rare"),
+  # LARNAKA SALT LAKE: waders in the reeds, no freshwater ducks
+  ("MAP_SAFARI_ZONE_CENTER", L, "VENONAT", "DODUO", "all"),
+  ("MAP_SAFARI_ZONE_NORTH", L, "PARAS", "DODUO", "all"),
+  ("MAP_SAFARI_ZONE_CENTER", W, "PSYDUCK", "WINGULL", "all"),
+  ("MAP_SAFARI_ZONE_EAST", W, "PSYDUCK", "WINGULL", "all"),
+  ("MAP_SAFARI_ZONE_NORTH", W, "PSYDUCK", "WINGULL", "all"),
+  ("MAP_SAFARI_ZONE_WEST", W, "PSYDUCK", "WINGULL", "all"),
 ]
 d = json.loads(F.read_text(encoding="utf-8"))
 enc = {e["map"]: e for g in d["wild_encounter_groups"] for e in g["encounters"]

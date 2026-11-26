@@ -1239,7 +1239,7 @@
               {
                 "min_level": 28,
                 "max_level": 28,
-                "species": "SPECIES_PONYTA"
+                "species": "SPECIES_GRIMER"
               },
               {
                 "min_level": 32,
@@ -1308,7 +1308,7 @@
               {
                 "min_level": 28,
                 "max_level": 28,
-                "species": "SPECIES_PONYTA"
+                "species": "SPECIES_GRIMER"
               },
               {
                 "min_level": 32,
@@ -1377,7 +1377,7 @@
               {
                 "min_level": 28,
                 "max_level": 28,
-                "species": "SPECIES_PONYTA"
+                "species": "SPECIES_GRIMER"
               },
               {
                 "min_level": 32,
@@ -1446,7 +1446,7 @@
               {
                 "min_level": 28,
                 "max_level": 28,
-                "species": "SPECIES_RAPIDASH"
+                "species": "SPECIES_GRIMER"
               },
               {
                 "min_level": 34,
@@ -1505,7 +1505,7 @@
               {
                 "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_VENONAT"
+                "species": "SPECIES_DODUO"
               },
               {
                 "min_level": 31,
@@ -1525,7 +1525,7 @@
               {
                 "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_VENONAT"
+                "species": "SPECIES_DODUO"
               },
               {
                 "min_level": 23,
@@ -1535,7 +1535,7 @@
               {
                 "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_VENONAT"
+                "species": "SPECIES_DODUO"
               },
               {
                 "min_level": 23,
@@ -1550,27 +1550,27 @@
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 25,
                 "max_level": 30,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 35,
                 "max_level": 40,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               }
             ]
           },
@@ -1704,27 +1704,27 @@
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 25,
                 "max_level": 30,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 35,
                 "max_level": 40,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               }
             ]
           },
@@ -1813,7 +1813,7 @@
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_PARAS"
+                "species": "SPECIES_DODUO"
               },
               {
                 "min_level": 30,
@@ -1833,7 +1833,7 @@
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_PARAS"
+                "species": "SPECIES_DODUO"
               },
               {
                 "min_level": 26,
@@ -1843,7 +1843,7 @@
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_PARAS"
+                "species": "SPECIES_DODUO"
               },
               {
                 "min_level": 28,
@@ -1858,27 +1858,27 @@
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 25,
                 "max_level": 30,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 35,
                 "max_level": 40,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               }
             ]
           },
@@ -2012,27 +2012,27 @@
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 25,
                 "max_level": 30,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               },
               {
                 "min_level": 35,
                 "max_level": 40,
-                "species": "SPECIES_SQUIRTLE"
+                "species": "SPECIES_WINGULL"
               }
             ]
           },
@@ -9015,7 +9015,7 @@
               {
                 "min_level": 17,
                 "max_level": 17,
-                "species": "SPECIES_SPEAROW"
+                "species": "SPECIES_PONYTA"
               },
               {
                 "min_level": 17,
@@ -9194,7 +9194,7 @@
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_CORSOLA"
+                "species": "SPECIES_PSYDUCK"
               }
             ]
           }
@@ -9502,7 +9502,7 @@
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_LUVDISC"
+                "species": "SPECIES_CORSOLA"
               }
             ]
           }
@@ -9656,7 +9656,7 @@
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_LUVDISC"
+                "species": "SPECIES_PSYDUCK"
               }
             ]
           }
@@ -10268,17 +10268,17 @@
               {
                 "min_level": 20,
                 "max_level": 30,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_SQUIRTLE"
               },
               {
                 "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_SQUIRTLE"
               },
               {
                 "min_level": 35,
                 "max_level": 40,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_SQUIRTLE"
               }
             ]
           },
@@ -10333,7 +10333,7 @@
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_LUVDISC"
               }
             ]
           }
@@ -10422,17 +10422,17 @@
               {
                 "min_level": 20,
                 "max_level": 30,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_SQUIRTLE"
               },
               {
                 "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_SQUIRTLE"
               },
               {
                 "min_level": 35,
                 "max_level": 40,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_SQUIRTLE"
               }
             ]
           },
@@ -10487,7 +10487,7 @@
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_LUVDISC"
               }
             ]
           }
@@ -10506,7 +10506,7 @@
               {
                 "min_level": 3,
                 "max_level": 3,
-                "species": "SPECIES_DODUO"
+                "species": "SPECIES_MANKEY"
               },
               {
                 "min_level": 4,
@@ -10516,7 +10516,7 @@
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_DODUO"
+                "species": "SPECIES_MANKEY"
               },
               {
                 "min_level": 2,
@@ -10526,7 +10526,7 @@
               {
                 "min_level": 2,
                 "max_level": 2,
-                "species": "SPECIES_DODUO"
+                "species": "SPECIES_MANKEY"
               },
               {
                 "min_level": 3,
@@ -10546,7 +10546,7 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_DODUO"
+                "species": "SPECIES_MANKEY"
               },
               {
                 "min_level": 5,
@@ -10556,7 +10556,7 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_DODUO"
+                "species": "SPECIES_MANKEY"
               }
             ]
           },

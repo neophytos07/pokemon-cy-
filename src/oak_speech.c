@@ -600,7 +600,7 @@ static const u8 sKyName_M11[] = _("TASOS");
 static const u8 sKyName_M12[] = _("YIANNIS");
 static const u8 sKyName_M13[] = _("KLEO");
 static const u8 sKyName_M14[] = _("LAKIS");
-static const u8 sKyName_M15[] = _("MEHMET");
+static const u8 sKyName_M15[] = _("FANIS");
 static const u8 *const sMaleNameChoices[] =
 {
     sKyName_M0,
@@ -631,7 +631,7 @@ static const u8 sKyName_F6[] = _("STELLA");
 static const u8 sKyName_F7[] = _("KATIA");
 static const u8 sKyName_F8[] = _("SOTIRIA");
 static const u8 sKyName_F9[] = _("ELLI");
-static const u8 sKyName_F10[] = _("AYSE");
+static const u8 sKyName_F10[] = _("ANTHI");
 static const u8 sKyName_F11[] = _("ANTRI");
 static const u8 sKyName_F12[] = _("XENIA");
 static const u8 sKyName_F13[] = _("EFI");
